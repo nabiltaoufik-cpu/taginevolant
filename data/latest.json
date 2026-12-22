@@ -1,13 +1,391 @@
 {
-  "updated": "2026-12-21T23:01:36.212859+00:00",
+  "updated": "2026-12-22T14:01:33.399694+00:00",
   "items": [
     {
-      "title": "\"EDUHACK MAROC 2026\": La Grande Finale de la première édition célèbre l'innovation pédagogique à Marrakech - MAP Express",
-      "description": "\"EDUHACK MAROC 2026\": La Grande Finale de la première édition célèbre l'innovation pédagogique à Marrakech MAP Express",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeGNscTgzZEE4ZWNuYkhOOGtBT1Z0UUREX1FBakc0NmFmWnFFWGkzdzNhN0ZaQ3p2R3VablVSZE9ndkZrcElLV0t3UlFMbFg4ZFNTaEFhaXpwWjJjd2p3TVZheEpQY00wci05OE9YZXhScExrUnZaNm5zaW9zbXV3dEJhUlVMVlRwQ0ktNURBaWU3UmpXY2VvYlFhOG5mbDRFTllkQmtKVkhRTlFHd0FCUk55YnhaOXJoNVZ4Y21LVlEzcURRby15SkdTcUVxZmRNNGI2QzZ1WXhkVGVvdWJWYw?oc=5",
+      "title": "Éducation au Maroc : le Conseil supérieur dresse son bilan et fixe ses priorités pour 2027 - Atlasinfo",
+      "description": "Éducation au Maroc : le Conseil supérieur dresse son bilan et fixe ses priorités pour 2027 Atlasinfo",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcktMVXoyWmJLS3dZRkdSRUZYdVdyVnZnUlBwanVCUmxDOVlrUkU1VnZER1AycHo4RTEwSWVJLUJYUkZBREdsMnRtT3lKbGtTak9VMm5oOWZ3N3FWTm4xNnltX0RzcFNHTzVSOGhfZW12Yk9uZW5rOTBCbWRVV21lR2p6RXFVUjRhWU05bFVPM2RxYVhzQk5iSWRObDl4bEpEZUc2c0JlLUo5UzB1cHc?oc=5",
+      "source": "Atlasinfo",
+      "category": "Société",
+      "published": "2026-12-22T13:50:10+00:00",
+      "image": null
+    },
+    {
+      "title": "« Rentrer dans n’importe quel système très facilement » : comment l’IA multiplie et accélère les cyberattaques - Le Dauphiné Libéré",
+      "description": "« Rentrer dans n’importe quel système très facilement » : comment l’IA multiplie et accélère les cyberattaques Le Dauphiné Libéré",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObkxHTnIwRERma0tpUV9sQlEybWZub1RSRm5PZS1TeWxaSFBFMkdUeTZPYklUTkhJVkZOM3M2ckhiM1RtQjdmTkhURUhzVnpjUk1QMVZ5Z2JQaUNwYVJRT19iTzR1dDAtU3c4RFRMeWdkaExlRmZqN1NIREdaRS1rTkhldnBxcmdqSl9zRDdYWnhoenVlQW9UTkpHQllxakptcUhzaTd3VjQ5QnY1WUI1LVFYdkRzLXJCbDdiS3F3c2ZBNjdCWHRiMURCb0cxbXR0djJ5ZkRZdDRKZzI4RUVncUh5YmpPeVR6NTRmc0JFNkpZQjUtT3E1cw?oc=5",
+      "source": "Le Dauphiné Libéré",
+      "category": "Technologies",
+      "published": "2026-12-22T13:27:27+00:00",
+      "image": null
+    },
+    {
+      "title": "Aterian identifie huit cibles prioritaires sur son projet de cuivre au Maroc - Le Nouvelliste Maroc",
+      "description": "Aterian identifie huit cibles prioritaires sur son projet de cuivre au Maroc Le Nouvelliste Maroc",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS1dmeFd6NTFVTm5YRUx5bVVQV20zT0ctVlkyYVpNcnhhWk5XQkE0TUpGbkowT21oRVRKVlFuQ3ExMDRLMXYtUUpGZE5RVzdoVHZXaC1wT19xNnRDVWFHSHUtcS1TNTc1T0NhSVpmNmZtSnl3N1c4dmtJVHpRNzFmNlVGdVhHbVNsVUoyR1JuWTJ6MWZDQlluMk5IcmVuVHJyRWdBVHVtZDJjdw?oc=5",
+      "source": "Le Nouvelliste Maroc",
+      "category": "Société",
+      "published": "2026-12-22T13:18:45+00:00",
+      "image": null
+    },
+    {
+      "title": "Le 13e Concours international de photojournalisme Stenine a été lancé à Moscou - Alwihda Info",
+      "description": "Le 13e Concours international de photojournalisme Stenine a été lancé à Moscou Alwihda Info",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEhyaWVNa0ZhVE84OUpzVXpGaVVJRmJrbm5wVG9SVHdIbG9kNzVXU2FicldDbmMzZ0laNW0zYjhVMnBTLVIydkJGTHo1VkJURV9PVGVmN1RPbW84bjJxWXdueVp2blpWckF0Rlhtb2llOHFEaVgtcmk2VjNEWHI0UW1qR01oUzQyS0I1bGpYbFVfcmUwQnlNaXFaQlpDcnQ1VUhLSU1vZlFfWDQ?oc=5",
+      "source": "Alwihda Info",
+      "category": "Monde",
+      "published": "2026-12-22T13:18:09+00:00",
+      "image": null
+    },
+    {
+      "title": "Ahlam Jebbar publie « Moroccan Dreams », un portrait du Maroc en mouvement - Atlasinfo",
+      "description": "Ahlam Jebbar publie « Moroccan Dreams », un portrait du Maroc en mouvement Atlasinfo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWnNucjBzRGdmLU1zaWZKSF90aFZzd3M5Tzc4MGxLQTNfVVYxckxxdGJPeWI5UG9tbjFqbFU5ZGRVakk2NmFhcUd6eDFodk1zVzM3a1pwNmVWZzBfM0t4MW1xQjFVZ095SmtudkZvUWZpUWdNb0dIMmF3ZHVWcF9TN1M1SGtvUDg3cHVHLXN3bEhucFJK?oc=5",
+      "source": "Atlasinfo",
+      "category": "Culture",
+      "published": "2026-12-22T12:59:56+00:00",
+      "image": null
+    },
+    {
+      "title": "Badr Diani, champion de PFL MENA 2026 : « Une fierté pour le Maroc » - La Vie éco",
+      "description": "Badr Diani, champion de PFL MENA 2026 : « Une fierté pour le Maroc » La Vie éco",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObXVJNjVzRGtKY2pjLU81ZS1UWjZUSEZ1VEE2U252SDZFZVV0MWFvdGtCWXFwQ2ozOUF4WjBwZ3AydjcyVU10bEpiLXZxNGlqSmpBckdjaFcwOEZmUUp2Qzg3X3I1UGFXZlJOd28yNHdRLUM1bV9VZmFFa0d3UWZ1eElTeFRNVVBJMkFUMFNldURtczd1YU9VNg?oc=5",
+      "source": "La Vie éco",
+      "category": "Sport",
+      "published": "2026-12-22T12:50:03+00:00",
+      "image": null
+    },
+    {
+      "title": "Boxe : le Maroc lance la NBL, un championnat professionnel par équipes de Tanger à Dakhla - Maroc Hebdo",
+      "description": "Boxe : le Maroc lance la NBL, un championnat professionnel par équipes de Tanger à Dakhla Maroc Hebdo",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSXpnVUE3c2t1bzZtNkNjV0tRQldFdG12Z1MweF9yTUJXTzl2VHA5UHA2N2dsakRXeEZNOUMzWER1SjBJanF6azl3bHNweXVydV9rRkZxbUp6Sk85X0RVSy0wSXdGTkNJbGVGVzhFTl84WVFOZnRzbWMwVEN4bnNhZ25ZYTIwMVRKd2dZdWhDbjZTb3lCdmQ4cTl6eFROTEdmbzVZUDltWUplRUtGZ1FILUdnVFNoTzdia0ZERmgxTQ?oc=5",
+      "source": "Maroc Hebdo",
+      "category": "Sport",
+      "published": "2026-12-22T12:32:00+00:00",
+      "image": null
+    },
+    {
+      "title": "L'OCDE cite Iberdrola comme exemple d'application de l'intelligence artificielle - Atalayar",
+      "description": "L'OCDE cite Iberdrola comme exemple d'application de l'intelligence artificielle Atalayar",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQV2hnbF8wRy1oVjJlTm54MnAtRzBrUXFGRVBneU9LT2Jod1M5ZndCQjNoQ3lUaWtsT01IOXFSUmxyX0xqcUhyOGJKOURZZ1ByaE16cWs4U3g3WkRHVllPT3RKVWNOOWhMZWVkbmhCMVB2MndLbDVlekxDMzJJVG5tTVU3V2h3WHloSTQ2OFpDY0xqZkV4Nk9IOW5WZS03N1F4Z3kxRHJOekxIODV0QWhtWko0SVJDWW1TdE9DbElCS1QwRC1NOTRyNE9YM25nLWhJMDFZV21lejEycm1RYlh1cmNlY2h1UmFMYTNRclhndVp5YnRC?oc=5",
+      "source": "Atalayar",
+      "category": "Technologies",
+      "published": "2026-12-22T12:30:00+00:00",
+      "image": null
+    },
+    {
+      "title": "La compagnie israélienne El Al se pose de nouveau à Marrakech après trois ans d’absence - Le360",
+      "description": "La compagnie israélienne El Al se pose de nouveau à Marrakech après trois ans d’absence Le360",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOODZHRGExSmg1c0VJNUdQMW9LSDVSNEdqTWVtOFBPaktXNWJxd0JlaW5Gb2VFakxMeTU0T2NkX3JzZmRSdlNWVTBLWnB1bi11ZGlYclhGQk50VHZFeTNFOEhmc0p2MXJMdkFUQjJfYmZTcG1MUWNhQjM5amNaNzdLc0NFblNkNkNnOFBEQjZEZnU2R0pxUUdLcEhub1JxaWZFTTdtMUFjcWhiS0N2al9xd2FOVlBxdkExc25DeEF1dFVqbVdBS0tpWENySTMzRGRqZnozNE9XYjhmWkNU?oc=5",
+      "source": "Le360",
+      "category": "Économie",
+      "published": "2026-12-22T12:16:54+00:00",
+      "image": null
+    },
+    {
+      "title": "Parution de l’ouvrage “Moroccan Dreams” de la journaliste et essayiste Ahlam Jebbar - MAP Express",
+      "description": "Parution de l’ouvrage “Moroccan Dreams” de la journaliste et essayiste Ahlam Jebbar MAP Express",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMzJnUURsWUpsSGM5SFFfQjQ0Y2RsQ19sX2ZjOGNEa0RDZElxOVloWXlqSEJuY0lTdVBDcmtzZlNobVlkN2VISWV4Yk9Zb2otYlE3WlBUci1tRFNfaEJHQkhfd0lDZWJmT0xGZHFKdWlJbjR6QnNJNHZMT2JHLXRCTGg3SGcwVE9WWnBqNHZNaXRwejUzaXpoeDRJNU0zd29uYVJGTzVZNUE3UWwxcjFQNjQ5a2dQRXJZZEFDVHE1QW0?oc=5",
       "source": "MAP Express",
-      "category": "Maroc",
-      "published": "2026-12-21T22:15:31+00:00",
+      "category": "Culture",
+      "published": "2026-12-22T12:16:49+00:00",
+      "image": null
+    },
+    {
+      "title": "En 1984, deux entreprises néerlandaises installent leur projet dans un hangar qui prend l’eau : il devient l’un des piliers de l’industrie mondiale des puces - Futura, le média qui explore le monde",
+      "description": "En 1984, deux entreprises néerlandaises installent leur projet dans un hangar qui prend l’eau : il devient l’un des piliers de l’industrie mondiale des puces Futura, le média qui explore le monde",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNcERycDZQQnNLQUxhUThvRDBBVTQ2dW9WczJ4SGdhNk9hQ0s1bXFGWm4tVm0wTHJ4TXBXWnRVZkVuWHZyaHhZYS1wSl9lN2pCV1pxanJwZmRtMzNneVJTVkIyVENhdXZfSGs2ZnItX2hZTHEwclZFOWRLcFAtdmRTS0x0RU5Fb0hYTmVvZ3lpZGVqekdRdGxNMmRaLV9uU3Ftd29aakkzblJQYUtTb0N6cTFhN1JKUGxPWTVZOUJRcGxEa2wwUmdNX2tCN3EzTkFzV3IybjlWTHFZUGQ1RzNuMHh2akJtLWktWmtOVlI4Z0xWZ0cwcno2OGM0d3NJazFGMXBLMG1tNXQtdThSWFFFMndPdEkxQQ?oc=5",
+      "source": "Futura, le média qui explore le monde",
+      "category": "Technologies",
+      "published": "2026-12-22T12:02:00+00:00",
+      "image": null
+    },
+    {
+      "title": "La journaliste marocaine Ahlam Jebbar explore le Maroc contemporain dans « Moroccan Dreams - Atlasinfo",
+      "description": "La journaliste marocaine Ahlam Jebbar explore le Maroc contemporain dans « Moroccan Dreams Atlasinfo",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeGZ1bTllV1RoVGxSZnZnaHBHU2g5OEpVV3dWZEVFcG9rTGxqVU1wOEJzQ2podUVNYTJlWUZ0Uk43NGIxUWl1VmxybE40STJvUDJiNmFGX1FsNTJPcHp1U2F5Skh3SFIzSTB4aUNFa2d4SEhkVDVyaWV5WjhRa0FXTlhRSWp4VEF2V1BqRU55UFBoRmc2MVhxY3BPRlBsRDdBNElYNlk4SmwwQmQ5VVE?oc=5",
+      "source": "Atlasinfo",
+      "category": "Économie",
+      "published": "2026-12-22T11:54:15+00:00",
+      "image": null
+    },
+    {
+      "title": "«De gré ou de force, tout le monde va investir» : la ruée d’épargnants français vers l’IA, nouvel eldorado à risque - Le Figaro",
+      "description": "«De gré ou de force, tout le monde va investir» : la ruée d’épargnants français vers l’IA, nouvel eldorado à risque Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYkJZbm1MZm0yZ0wzWnR3NVhDc2stZjVVWERHQlhFdDRWcnhTdEdxUXc0V2RlTVlYdkN0Rlh5YjJBS1VnTU13b2pyYnRFOFdSU0tmU2xzQnN2Q0hlZmdyZVRlWlc4aU9naHdCcU52ZnBnVjg1a3I5Wk5HUlIyMUx2TjgxQjFNOW9uSGRnOTRfdTJpQlRqaUVFZ2RXT2x3bXRXY19Dc0J0TVZ6RGVMTjdBZ21nZ0hnMDN4Zm85Uy1HellwOHNmY1B4MjJiV1V6R1JueGFjWTJzd2g3aWJYSUoyVGIyWkRrd3JMRkVFVlV1eF83QQ?oc=5",
+      "source": "Le Figaro",
+      "category": "Technologies",
+      "published": "2026-12-22T11:30:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Vente présumée de places à Enco 5 : le maire de Matoto dégage sa responsabilité - ledjely",
+      "description": "Vente présumée de places à Enco 5 : le maire de Matoto dégage sa responsabilité ledjely",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWRhMGxxYVdRRk83OGNXOXlFT1gtQ2lIbWJBM3dSdEQ3ZWNhWmswWXpEbzBIWkd5RmZxcC10SVU1enRMbVdpQWZSNkh6d3hILUR4ZDFiMEN4RTU1NVphZnlETUMxZ1R5dEFaeS1fcGdPaW1zOFZ4V2EyMGwxb2Q1MTdkTTlKNXREVFlESWRWQjdlRmJjRTN3M2dQQnBEclRYNEpJTXRXdW9GeF9UeWc?oc=5",
+      "source": "ledjely",
+      "category": "Monde",
+      "published": "2026-12-22T11:26:32+00:00",
+      "image": null
+    },
+    {
+      "title": "Fortes rafales de vent et fortes pluies, mardi et mercredi, dans certaines provinces du Royaume - SNRTnews",
+      "description": "Fortes rafales de vent et fortes pluies, mardi et mercredi, dans certaines provinces du Royaume SNRTnews",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbS0zU3hBbzJOem1OeVAwVklnUTI1aFhPMGFhMHpmQTYxTXpiNE5mRXVtSWR0dHMzZUJ2OHAwblhiUndBUHRSQURueXVZVUQ4LVpOdzRlUi1VZS10NGhkdElBV2FRZ0ZOVUpsTTQ4X1V2d3QwNnFVRk82QXJKal9Ra3h2M0NlYjczLUxqMXVDQWlIU21GaE9BNTZEZHNRdE1UNnRSaDdZaFVRcVFJdEdIbG4taVBOQXNC?oc=5",
+      "source": "SNRTnews",
+      "category": "Culture",
+      "published": "2026-12-22T11:25:00+00:00",
+      "image": null
+    },
+    {
+      "title": "LCI en direct : info du jour en direct - TF1 Info",
+      "description": "LCI en direct : info du jour en direct TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1mRGd5UklDQ2I5eDMxOTR3ZzFLRkJJcEtPOUxCdmJWeEg5R3B0c29nbHItd1VSNWlRRVFycm9rREtqZzFV?oc=5",
+      "source": "TF1 Info",
+      "category": "Monde",
+      "published": "2026-12-22T11:21:38+00:00",
+      "image": null
+    },
+    {
+      "title": "La société minière britannique Aterian retient huit cibles cuprifères à Jebilet Est, près de Marrakech - برلمان.كوم",
+      "description": "La société minière britannique Aterian retient huit cibles cuprifères à Jebilet Est, près de Marrakech برلمان.كوم",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTEdJbU1pV1hiZEN2M1ZfZ3JMa3VtMnhZVHBtU3NMOUxPQUM4WTNWTm9UelJacFlWWVlldlVMY3ZRQ3ZYWkNTZ2pCYlJZeTRWUk5QREdMRVFTaUpCVnI0dk8tN3pLMnp2TzU2QmRRbERSY0gzQ2Q0RVNIY0NPUFFDZHdGT3BTNE1iU3BmRlNFMWIxUWdjTXl4QjdXb05QaFMwLTFXbm1PSm1LWnJjeXdudVpPRVpaaTlELTB0N242aEVhTHloMlE?oc=5",
+      "source": "برلمان.كوم",
+      "category": "Société",
+      "published": "2026-12-22T11:14:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Explosion du port de Beyrouth : neuf hauts gradés placés en détention - Lebrief",
+      "description": "Explosion du port de Beyrouth : neuf hauts gradés placés en détention Lebrief",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVQySmZST2ZTMTVqdlZyTEZBN2s0LTQ0NjhlN2RsYTlpY240OGNxRndQWVJ2MndDYjBHQlhLNGV4TDJxTEdFMXNaTHRXTFd5YWhMSDVtR3llaFJLR2tldzVjU09YQl9LdUVnX1B3amxFTEdsMm1XY0hXRWlEeDRlejJSWFVrMTlKSFNGX0FtZmpvN2tSR09vaWtfTE5aQmprU2VJ?oc=5",
+      "source": "Lebrief",
+      "category": "Culture",
+      "published": "2026-12-22T10:59:00+00:00",
+      "image": null
+    },
+    {
+      "title": "SAR la Princesse Lalla Meryem représente Sa Majesté le Roi aux obsèques de Mme Bernadette Chirac | Page 58 - | MapNews",
+      "description": "SAR la Princesse Lalla Meryem représente Sa Majesté le Roi aux obsèques de Mme Bernadette Chirac | Page 58 | MapNews",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbDdMdngybGR4bl8yLTdIX25OZWh5aVloM01KU1ZtUWxFYW44YzdZcnA4am1ZN0MtS0o5dHhCQlJjZ3NuNHlnXzR2LVVibmNhSUl6djlyaXg2cDBNZS1rXzRHbTc2Y3dELXhlMFNoVTBjYWJGYnJzMHB0dHBPQTBZTTlMT1RSMFFtRjh2czhSVjU0dXpCQ2JtS0FwYXVnanpzSW02S3lQaHY0N29Ea214VHJjLVdMOTVlclV5Tkg1ZU9uRUhsQi1KWjBOZzRfMjJHT1M1MEQ2U281cGlYSGpQa3N3?oc=5",
+      "source": "| MapNews",
+      "category": "Culture",
+      "published": "2026-12-22T10:54:48+00:00",
+      "image": null
+    },
+    {
+      "title": "L'IA permet aux individus de travailler plus rapidement, mais peut rendre les équipes moins efficaces. - Vietnam.vn",
+      "description": "L'IA permet aux individus de travailler plus rapidement, mais peut rendre les équipes moins efficaces. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNamp1YmI2TFZ5SFdrN09sWWI3TkdJUTk1cGNmQ0s0VjBMT3BKSC05RnM4dTJRWVF2NVplSlpEdXUydklYbHdjUExmS1BLaHpJc211NnZiTnltS09BS2djRWYzcWI4bmZGbzhleVRWdTJ5QlRPa1dtM3NFQUJ6Uk1uSU1rZmQ5c3hEZDJSZUd6cXJiZ0FTcFdibmNiSnMtVW1nSWVEREY3Zw?oc=5",
+      "source": "Vietnam.vn",
+      "category": "Technologies",
+      "published": "2026-12-22T10:43:24+00:00",
+      "image": null
+    },
+    {
+      "title": "« Il n’est pas marocain »… La grand-mère de Lamine Yamal explique pourquoi il joue pour l’Espagne - 20 Minutes",
+      "description": "« Il n’est pas marocain »… La grand-mère de Lamine Yamal explique pourquoi il joue pour l’Espagne 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQm5zTE93bERxejJudjBhWGdvT0xWbW80VzJYLXpRQmVfTEY5aDlHQlNLM0ZFOXhfeDZwWmlkZlR5ZXV3NEZKeGVlQ1FJWHU5R3IzYUgzcmYzVkNoZ3ZOdlN2RUFsUWNhUDBkU2p2dlZfSVlIZGRsMGlQMF83ZEZkRWdrRVFGS0M5ZTI0cDNtTkc3b2k1SjF0V29fVlBDZnFPTHh5VC1XYjhTNE9kdDVXNFVDX2pCQ0JWd0xWRQ?oc=5",
+      "source": "20 Minutes",
+      "category": "Sport",
+      "published": "2026-12-22T10:40:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Holcim Maroc : un projet d’acquisition de SADET et de Sable et Mortier Maroc - Boursenews.ma",
+      "description": "Holcim Maroc : un projet d’acquisition de SADET et de Sable et Mortier Maroc Boursenews.ma",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTQwSWRXVlk5ZjFidFpzQ0xjZVQwZnBVNEw5bzhOLWZCVTJ6VkNvU1dDYkVNM1FfV1pDblM4S3hveFFpNm13VW5Mb0VvYVBLaEdWck9JYVVpdnM4SXpWd1JUaGptR2t1OC13NWM1N3hFaXRBcVJYNnNCek5hVzY1aXZsWGdPWUhubkF3aTVjQV80Zk0ya0gtbTBlXzcwVTZxWmpmTGdqOHV3NGRweWpuSw?oc=5",
+      "source": "Boursenews.ma",
+      "category": "Société",
+      "published": "2026-12-22T10:35:52+00:00",
+      "image": null
+    },
+    {
+      "title": "DGI : plusieurs échéances fixées au 31 décembre - Lebrief",
+      "description": "DGI : plusieurs échéances fixées au 31 décembre Lebrief",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWVg3UFB1enBTTVg3b3VpSFFJRmk0ZTMtVE53SFN6aGgyZVE1LThKUTNUYTZ5M0VoZGhIUlpSNnJkM3dUeUVZRENSWjduc1Q5dVo2ZU9FMm1fTlN0bElZZlRVWmhzano0OVBVVzE3WXAxLXhZa2hRM29ad3RBU1FnSWtLb25tdw?oc=5",
+      "source": "Lebrief",
+      "category": "Économie",
+      "published": "2026-12-22T10:22:00+00:00",
+      "image": null
+    },
+    {
+      "title": "En Pologne, des graffitis attisent les tensions avec l’Ukraine - Yahoo Actualités",
+      "description": "En Pologne, des graffitis attisent les tensions avec l’Ukraine Yahoo Actualités",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV01MdXdnRTF6RmwwY01xa0hqamJrMTBkbklBRzRXTi10aE9QREpia1p6OWhyMm8zU3VRbm10MF9idS1nWXVJLUltMmJlNWlMQ2hfU2VfN2NyMXFxVm1ZMXVqQTRYTm5mM0RoQWJXdklRcm4tWTU1YzVFQVBlMTNXYVY1b0s?oc=5",
+      "source": "Yahoo Actualités",
+      "category": "Monde",
+      "published": "2026-12-22T10:21:52+00:00",
+      "image": null
+    },
+    {
+      "title": "«Moroccan Dreams»: Le Maroc des ambitions et des grandes réalisations - L'Economiste",
+      "description": "«Moroccan Dreams»: Le Maroc des ambitions et des grandes réalisations L'Economiste",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOel9ZVndzNkRoWHVicHFTZzNEdVNBUy1vdXBXQXNxSjNZQmkwcXlxc1p4SnphZVJMYUtWMmpmaHZuam1iOG43QzNEcHBweV9lcWFrZUlER2E1V1RTc09STVl5RU5ydU4zNThFXzNTb3RNa0Q2enYyX0tYLUlXVVFmRWg0dHdQNkJpdjFINHZQWE9ob21FWFBaV1dLRXRCUTJCZVdSTmZubDVmTWM?oc=5",
+      "source": "L'Economiste",
+      "category": "Économie",
+      "published": "2026-12-22T09:56:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Travail saisonnier en France: les Marocaines au cœur d’une étude - LesEco.ma",
+      "description": "Travail saisonnier en France: les Marocaines au cœur d’une étude LesEco.ma",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQlNNY0VnUXo0VTN0OHc2WXd1eUJ4OEZONll4RWtaLU9LekxnSTNuZWdjZmR0V3dpMUFUQzc3ZEF6WFRhU0FJUi1IZmtjTGdURXFFYUZQcU04Tl96TDBwQl93Wm1xY0h5Mlh5aW04ZFVfSzJNb3NUOXhCaXNxSGg0VmIzbEZ6eklQUkdUOEMxRzhzUWFzbEdV?oc=5",
+      "source": "LesEco.ma",
+      "category": "Économie",
+      "published": "2026-12-22T09:44:30+00:00",
+      "image": null
+    },
+    {
+      "title": "Déclaration pro-Taïwan signée par 20% des députés lituaniens: la Diplomatie souligne la diversité des formes de soutien - Rti 中央廣播電臺",
+      "description": "Déclaration pro-Taïwan signée par 20% des députés lituaniens: la Diplomatie souligne la diversité des formes de soutien Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6bUhFTzZ1cWE3Mkx4TldiMzliVjFONHVEbWJVSUxBYW54RUx0Um9QU3lVVUJWdmZfX3V6QUtOclJzZDJiZXRvOXhjcE5CYVBTc1ozQ2FseTIxQUU3?oc=5",
+      "source": "Rti 中央廣播電臺",
+      "category": "Monde",
+      "published": "2026-12-22T09:41:57+00:00",
+      "image": null
+    },
+    {
+      "title": "La SMIT mise sur la Data pour renforcer l’attractivité touristique du Maroc - Le Matin.ma",
+      "description": "La SMIT mise sur la Data pour renforcer l’attractivité touristique du Maroc Le Matin.ma",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbm5jb2ptd0VQNVN2RU93My0yMjJfV1JFS0lwM2F5bFFiNzJXMkw0Rl9RMlo4VklqUldUYkJoc056dnNtTHhMZ1QyVVZNN05wN1FrdkpTTjF4bkhrZzFMS0hDOXYxVUQ3b2I3U1NxM1duXy13d21aMXFiYW13OVR5OXg2N3QyWHRNNXRSM1lDWW9zNnQyM3hTSDVMVE1vQmtNUWpqelpkRjh4dnU0aVHSAbMBQVVfeXFMT2ZMSFduVlN6aW5LQWluQnhRRXpYcXo3aklzWFVGRGd1cTVQUjRxTXN2VzFxY3hPcVVQZU81YUE4SUNsRS0xOXY4X2hIVzJtd1RjR0I0M1N1SklsaDM4RnFjUE1QSi1DS09FVmJtamVUaVd4Nmp1cUVULXI1WU10b05SM0lQRVJPaXhIYXMzc3ZvOUJVMGZ1ZzBMLTFFZlZPVnJoQ2dtU3QzQlBnT0xwZXVIcE0?oc=5",
+      "source": "Le Matin.ma",
+      "category": "Société",
+      "published": "2026-12-22T09:40:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Tourisme: plus de 39 millions de nuitées à fin octobre - LesEco.ma",
+      "description": "Tourisme: plus de 39 millions de nuitées à fin octobre LesEco.ma",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNel94azd3N1BIVGo5YTRoc2pRQzFCeDJxQkZpYm1oUXlsenRHdTBEN0hDdkd0aVlKNkM4MXFueExXei1OMHgxNmJqQWM4WkJyZ0dHQmNhQXhKWXF2SW1sbEI1SE82LUlJSWVrT2Y1aUJzdXkySUZiaENSR0R2Ym1tYXdoS08tXzZGbjBmRnJ3?oc=5",
+      "source": "LesEco.ma",
+      "category": "Économie",
+      "published": "2026-12-22T09:33:29+00:00",
+      "image": null
+    },
+    {
+      "title": "Candidatures aux instances internationales : Le Maroc consolide son positionnement sur la scène internationale avec 85 succès enregistrés en 2026 - SNRTnews",
+      "description": "Candidatures aux instances internationales : Le Maroc consolide son positionnement sur la scène internationale avec 85 succès enregistrés en 2026 SNRTnews",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTlNWWkFrUS1rVmRlOVZBcWROMHE3RmZBbzNNYlpZQUtic3c2ZWJQNWVPZWdqUW9qb3g1ZkcwX2xjR1ZjUkFNT0RXU2l6d0gtV2pwM0JnaGowWElxZlVxMktJYTBlMGMtb0pBN1BQYXdfempYVW5kcXJUbFRBRVVnOGNPeWdUVlRoTl9KblE2dlRsd19Zbi0zMmZWcXRCUXR5WjZOMXNkM3VwSk5HZnI0TzFmTkpvTWFVUmgw?oc=5",
+      "source": "SNRTnews",
+      "category": "Économie",
+      "published": "2026-12-22T09:31:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Mercato: l’OM ne compte pas se séparer de Nayef Aguerd - LeSiteinfo.com",
+      "description": "Mercato: l’OM ne compte pas se séparer de Nayef Aguerd LeSiteinfo.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTUl4R0FMdUFtWE1hb3RqUzVIUGViT1F5dE1FT1p0NENWUEVTUzJjZ1ZQWlctcC1XYm44RWpOWVdmcG9lRzg3S0dPa0ZNS0Vhb2hjeGxfdzV5d0w0SzJVbDZUOW1ISnU3M1JSU3BHMU9FWHppYXJlMmdzUXQ0WFJ1SGNYOTZ5VXVVczZVTVFWQnIwU0FnWWhSZF9jcnZQd9IBowFBVV95cUxPa0pKN1pRNjFXcFdoVEJ6Yk5udmhjM3FySnlsN1YwaTUtNHJFUWZZX25SNnVoMk5zSnVZLVd2RFNrUjFTODlVcEVranZJWUhjdjhVQWdlOVNGMDRrZXV6ZmItcFNEWWQtb0huMHJZUHRIa2NvRmpvckZEM3NFdEMySHkwS3N1T3RlWHh5RXJuMWZYLWNQNjVlNk5abjRyYWZXQ1RF?oc=5",
+      "source": "LeSiteinfo.com",
+      "category": "Sport",
+      "published": "2026-12-22T09:27:00+00:00",
+      "image": null
+    },
+    {
+      "title": "[Vidéo] Actualités internationales du 22/12 : L’Iran menace de représailles militaires ; le cours de l’or atteint son plus bas niveau en près de trois semaines ; les États-Unis restreignent leurs exportations de puces d’IA - Vietnam.vn",
+      "description": "[Vidéo] Actualités internationales du 22/12 : L’Iran menace de représailles militaires ; le cours de l’or atteint son plus bas niveau en près de trois semaines ; les États-Unis restreignent leurs exportations de puces d’IA Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb2dnaGJMRXl4U0JYZjM5STZ3Q0dDaGhZdjJTUi1jWFBaMC1UQ3BzYWpwaUwyVEJSREkzeThOS2x6d2kzajZUVVQ3bWVsQ3psSUlVQjVYT1A4Rmo2bGhCREdrMmVSanBEYTQ4QUoyUmFVMC14cWZid2JndXdJcnFnLW1UWUFtWWkwd1U0elRxbEtES3RtSUhfcldKYm9PZWVBWk5iMWp3Sm5jcTJqZ1dMX1pvNjdpSldOT3p4bURMcTh1OTVDejlzb2xUdnY?oc=5",
+      "source": "Vietnam.vn",
+      "category": "Monde",
+      "published": "2026-12-22T09:24:25+00:00",
+      "image": null
+    },
+    {
+      "title": "“Moroccan Dreams”, un ouvrage qui célèbre le Maroc de toutes les fiertés - برلمان.كوم",
+      "description": "“Moroccan Dreams”, un ouvrage qui célèbre le Maroc de toutes les fiertés برلمان.كوم",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONDRrMGR5dzNRYjF6M0xkZHFXU2pkU0VHYjJ0ZUswa25Xd08wNmZoZmphbG8xSE5qUXBOUGpDd1BMekZlN1FmYVQzc09xZlFQVUx5WDNXUElpcUpOS0hLTmJtQldHOUIzZV9EZ09FRUFtX1ZhYmdZUmdYYjN3dUkwNFB2cW8wdW1oYVUxUWtMYVV4OW55a2tUQVByUQ?oc=5",
+      "source": "برلمان.كوم",
+      "category": "Culture",
+      "published": "2026-12-22T09:11:00+00:00",
+      "image": null
+    },
+    {
+      "title": "« Sans AI » : un nouveau bouclier numérique pour protéger les auteurs de l'IA - وكالة سوا الإخبارية",
+      "description": "« Sans AI » : un nouveau bouclier numérique pour protéger les auteurs de l'IA وكالة سوا الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVmZNMWdhdUtuYnYxdWxYQUpqY0pXd01NR0twRlE0bDZ3bUhDS1Myc0VDYnJLZXVZME9VNk9fNVVFcUZwSk9VcGczak1mUTd2ck1HRnFueF84Zm1WVFc5Rml1WUwtSDJCZ25XN1B4TWRVYXB3OXFDaXN2Nk1rU2lFN0U5REpyVTROalNPdmFQRU9kT0tIaWw0WUVhUE01XzVhVmlYRDBfdk13aXVrcl9PY09lcnViUjky?oc=5",
+      "source": "وكالة سوا الإخبارية",
+      "category": "Technologies",
+      "published": "2026-12-22T08:34:46+00:00",
+      "image": null
+    },
+    {
+      "title": "Made in Europe : Macron et le lobby automobile français - Lebrief",
+      "description": "Made in Europe : Macron et le lobby automobile français Lebrief",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHUwUy1wQUFPcDNobTIyTlpCenFFUUh4NUpOeGJiT0JhbkNWdTNQYkwzdmhaS2ltMDNodXhTRnJMVnhOb1lsTG94TlJ2b3FQM0lLYXVvVUhwSFZOQkR2ck9yVEZ6a3RFdU12Q0k3UUY4bVQ2UkZORDFXRjl0a2Vjd1h3R2Y3bnVwbldNUE15cXZMNnNfU0JZUkd2d0pnVW9tNVFxNU9WcFBlOVcwbnRhQg?oc=5",
+      "source": "Lebrief",
+      "category": "Économie",
+      "published": "2026-12-22T08:16:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Le Maroc participe au 9e Forum arabe de la communication et des relations publiques - Lebrief",
+      "description": "Le Maroc participe au 9e Forum arabe de la communication et des relations publiques Lebrief",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMLVhPZVV5Q2FHZ3BtcmhQcTNLa1FydmoyYnh2djFkcUtlYmtiSGU2Rk96R2xPNTIxTkZOODdWeGphN3UxNmYzSW83NmpaWjg3MEpGY19nSUpITTgzOEZadFAzZlgwa0MzVXdmQjcySjNzdTQ?oc=5",
+      "source": "Lebrief",
+      "category": "Société",
+      "published": "2026-12-22T08:14:00+00:00",
+      "image": null
+    },
+    {
+      "title": "La CPIDH examine la protection des enfants et des familles face aux risques de l'IA - وكالة الأنباء السعودية",
+      "description": "La CPIDH examine la protection des enfants et des familles face aux risques de l'IA وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKdmp2ZkRpSUFCTV9TdjdXYlpQTWxRMURuTW8ycWhOY1pPWWNNRUZQbmtpd21ZN1U3Z1FwMUN1NUZzaDJ1eTkzSmV3?oc=5",
+      "source": "وكالة الأنباء السعودية",
+      "category": "Technologies",
+      "published": "2026-12-22T07:43:22+00:00",
+      "image": null
+    },
+    {
+      "title": "Intelligence artificielle : Anthropic durcit ses règles pour encadrer les groupes d’agents autonomes - Sud Ouest",
+      "description": "Intelligence artificielle : Anthropic durcit ses règles pour encadrer les groupes d’agents autonomes Sud Ouest",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYWlkOTFjaFNFNlFuMW9tSVRJQ0RGWUVTZ19CUlpjRTVNbkxHWTh0Z3NydmtZdUVxUGtxckFad3pPSTFQQUJxT3E3d3NfRFFWcGs4OW9uNDVqVEZGWHpCUnhkVmxzajlsMnlMdXk3Nkg5RGR2eUJETG1sQXc0WFFTaUEtQVdZQzdMcGdCZk9qNTVVMGhSWk5Gb09yNUZacGt3Nmpubk5NNjllS2xYN3l3SlBVYTdObzNXc2gzcG85OTRLU0hfQ1hOVnFEM1JUOFdGeGVyTk5pYmpGR0w5QWtDdUR1OGZndXdwdzdmZXd0OWs?oc=5",
+      "source": "Sud Ouest",
+      "category": "Technologies",
+      "published": "2026-12-22T07:41:01+00:00",
+      "image": null
+    },
+    {
+      "title": "Macron au Liban, rencontre Trump-Eisenkot, verdict dans le procès Maradona… L’actu de ce mardi 22 décembre au matin - Libération",
+      "description": "Macron au Liban, rencontre Trump-Eisenkot, verdict dans le procès Maradona… L’actu de ce mardi 22 décembre au matin Libération",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQQXk1ME51TlhzQVV5LWlKdndfOVRhNHVBd3pjSC1SeWM0Tzd4TFR4V3l5anY3UWVJTmVlOThRdzVKNVVDV1lmZmVxTjBYeE13ZnozRkxoR0tDU1ZPUFBlR2prRXlwMnBsaFRySlZGQm0zeUpnX2dla1JtY0gxS0JxWWRQOXJDSGdRdlJjMXdtaFM5bVVNOXdGTVhPQ0w2X3BWZmdqY0ROeHpybnNra1ZUMzlWRk02d2tKZWE3MXB5LUc1c2NOMXc1NTkwMzYybEFlMy01aXFaZXkxSnE5TjNlQzhTb0tRbGp1VVljZm5scGtxcFljSnY2SnlqamJQUndVQUY3bTdmYjkwWk0tQng1SXBDME9ZSTNvWlJiOFQ5Y2k?oc=5",
+      "source": "Libération",
+      "category": "Monde",
+      "published": "2026-12-22T06:48:54+00:00",
+      "image": null
+    },
+    {
+      "title": "Liban : Emmanuel Macron veut une \"nouvelle mission multinationale\" - RMC",
+      "description": "Liban : Emmanuel Macron veut une \"nouvelle mission multinationale\" RMC",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcGhkXzM0UHlKcU9iVGxRYjBzeUdjVjRid1ZDdHNxN3lJd3hGOV9XSGhHbkZrSWhZRGFEZjJWYnVtMVFLZ0FQcGpZWHU3UmI3eEdNV3A5VjRPUnlaS00zNWNSVEhTbFBPMVRUZDcxMlNQaTZvY2tHQVBwcjhleGwzbVZybm1CcmxieDlLOUduWmVkaVdVVGR0akRDdlZJTWNFWm9fNDc2cjJ5UFlSNndrbllhWlExWFN5dUFYY1JqdGVBcExGaTFIcUJYbXliamdyT3c?oc=5",
+      "source": "RMC",
+      "category": "Monde",
+      "published": "2026-12-22T06:41:10+00:00",
+      "image": null
+    },
+    {
+      "title": "Mondial 2030: pourquoi la Fondation Maroc 2030 mise sur l’expérience et les réseaux d’Amaju Pinnick - RADIOMARS",
+      "description": "Mondial 2030: pourquoi la Fondation Maroc 2030 mise sur l’expérience et les réseaux d’Amaju Pinnick RADIOMARS",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5pWmJxZDRNMnVQaHJUaVN1Y3FHa2tzQU5tUG8wRU5qV01NQVpCQ3lmQkg4Nm1PMGV5aTd2Mnp5LXFqcmxzNUE?oc=5",
+      "source": "RADIOMARS",
+      "category": "Sport",
+      "published": "2026-12-22T06:12:36+00:00",
+      "image": null
+    },
+    {
+      "title": "Football. Abdelhak El Fadil, l’œil du Maroc en tribune à la Coupe du monde U17 - Le Progrès",
+      "description": "Football. Abdelhak El Fadil, l’œil du Maroc en tribune à la Coupe du monde U17 Le Progrès",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWFEaFhFemhBMUFjWVFGYVprT1c2UmZ1bWp5SlFOeFdLUGxXc0NVSTdQOGs1cjM3ZHozY05rVE1DSzlrWm5YdGFOdERyZ2U4b3I0UEc1c0x1dWUxX3ZIam1DeVlJVjFCU1VZMFJXRlBvRmhJaURtdS1DbndUSG1RbFBkR1hhakN2azlJbm5PcGNxc0hZcVczbmxxR2VBa1BSdXRRalo3cHI1SmJ3M3A4?oc=5",
+      "source": "Le Progrès",
+      "category": "Sport",
+      "published": "2026-12-22T06:00:45+00:00",
+      "image": null
+    },
+    {
+      "title": "«Moroccan Dreams»: Ahlam Jebbar raconte le Maroc contemporain en cinq chapitres - Le360",
+      "description": "«Moroccan Dreams»: Ahlam Jebbar raconte le Maroc contemporain en cinq chapitres Le360",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVjRGM3ZpNWJOaUFiVTh1NVFoS3UtaWt5SXhNdkRyNEQtSUdra0Y2cnFwTDgtTmpheUtWVlNlZzBoOHl4UEk5N1BldnJDZFVZQTZGNWl4SGRjQllWdWNodVhfaXFXVFl6a0JJdkdtYld5alU1cXNPczlVWGNkUHdxWHpyMkR5ZlMtdzFWVng4RHFNQWdsdGNHNUk3UWlQM0tod3F5UWdyaGx0T3JKU21pR1hyUWNheFM1ZzByd3piLWNnczFpWTdJUVduTVU?oc=5",
+      "source": "Le360",
+      "category": "Culture",
+      "published": "2026-12-22T05:46:00+00:00",
       "image": null
     },
     {
@@ -16,61 +394,106 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UNE9rTWFseTQtRXI4aGw1TGFFNEIzemlRcnFrTE9kUkY3bTl0c3dBUmhKUmNqYzBhMW1FS0NmOF85am5CVmdXUEsyc09mVkZNMnI0NC1fdzFNM2tQZ1RjNXVMZlRnYzlBd2Y1a2tGWC1uT2I2dFE?oc=5",
       "source": "Journal Chrétien",
       "category": "Monde",
-      "published": "2026-12-21T21:59:14+00:00",
+      "published": "2026-12-22T05:42:47+00:00",
       "image": null
     },
     {
-      "title": "Organisation de la CAN 2028 : Au Maroc, on imagine un scénario improbable - La Gazette du Fennec",
-      "description": "Organisation de la CAN 2028 : Au Maroc, on imagine un scénario improbable La Gazette du Fennec",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTVlSSm1HOE1aeHg2bHMtYVB5LTdSQi16MmNqTEhmcmNQYUUxbnFvelVOOFZUYVhTUXN6ZHVROUlwVS00aDBrRzJoSHF4TkJ3QzdyeHFaZUk2QmppSXR5TXRpaXA4OXR6bUxyclFDa2dielh3akhlV3lIS01YYWFYc2xyT096cmdKNEUwRW9DMEM1X2wyU2NEVHhWeXRKNTlUcjFz?oc=5",
-      "source": "La Gazette du Fennec",
-      "category": "Maroc",
-      "published": "2026-12-21T21:35:05+00:00",
+      "title": "Thaïlande: vers un retour de l’exemption de visa pour les touristes marocains? - Le360",
+      "description": "Thaïlande: vers un retour de l’exemption de visa pour les touristes marocains? Le360",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUHRndmFtbFZjbHVuQ21BSWhTY1RxN0hMdVlMbHNDQ3lLcURzNzZIZHVyU0lUODB6dTVDem0wVVllNTNMQTVCLUVoemtvbEdUbWppWjJndVo2TG04SGhrVG1iTWVzMnhndWhoZEhhZFRyUzhKcFp1UFNDZTBiZThCM0o2SF9WX2dXcmZlME1kekhlX0RjRXhTZVFHX0l1dU8xVlNZS3dDTnFBd044SFNHQ056b01IeFl3M0EtRGliak1NN2xGckctTXBMZU8?oc=5",
+      "source": "Le360",
+      "category": "Économie",
+      "published": "2026-12-22T05:30:00+00:00",
       "image": null
     },
     {
-      "title": "Ligue 1: l'OM souhaite conserver Nayef Aguerd dans son effectif - SNRTnews",
-      "description": "Ligue 1: l'OM souhaite conserver Nayef Aguerd dans son effectif SNRTnews",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSEtIVlFaQ1M3d04zWjlaX2QyaUluWDNETk04OU5sQ0FPMXR4RGlsOHQ1dUxWUE9tTTBxYW5nYngzVnFqTGRQWXFYQnFJWkJWdXFnSExkWFVocXlDTVFJcjZCWTVEY1RWQ3VIYnpPRWhpNFdPMFpUcGxnOV8wNkNsV0EtN1kzX3BqQy1URmVwYzMxTXo2anRCNm9qNEhOX3ZZWHc?oc=5",
-      "source": "SNRTnews",
+      "title": "Mondial 2030 : le Nigérian Amaju Pinnick rejoint le Conseil consultatif de la Fondation Maroc 2030 - L'Opinion",
+      "description": "Mondial 2030 : le Nigérian Amaju Pinnick rejoint le Conseil consultatif de la Fondation Maroc 2030 L'Opinion",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNZnFuZGFWTGVYNzVTSnMtam1qdG16ejBzV3hPcHdxSjY0aS01RVR3eXNfYUVXQkxPNmtYbUlCTGFXNG5HOVpyUG1saVZWTFd1RmlSWTB0c3hCUEJNWDZJOFRlVWJqOHoybzlrc2dmSGZ1c3l1c05Fb3NLSjRNM2wxSzY0S0pKdVQyWFZDWktRQ2ZuZTF0SnBORE15UDJHVWtXeGRkX01JSU9VVDNYcHhzUjh3bkdkRms5TXh0eEp5Q0QtMi1zUFNiTFhwLWpySTJUS1BtTlVVU2psUEpRQjJsVHBUWFFoQUFpUE44VTc1RzZtblRfNXBvZzhYWXhwYWVRcHVSOWViZ2Y3SG9qQUhMbzljUnlkVnBV?oc=5",
+      "source": "L'Opinion",
       "category": "Sport",
-      "published": "2026-12-21T21:23:00+00:00",
+      "published": "2026-12-22T05:27:01+00:00",
       "image": null
     },
     {
-      "title": "Viandes rouges : le gouvernement se fixe l'objectif de réduire le prix du kilo à 85 dirhams - lopinion.ma",
-      "description": "Viandes rouges : le gouvernement se fixe l'objectif de réduire le prix du kilo à 85 dirhams lopinion.ma",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdFJ5NjJtNldFSkZQRWd4Wkt0ZGRyTk11b29hLTN2MUFMWDBHOXVqSDZ5eHo5ZFVZSTVEUVZEZGZuclZLZEdkVVBEVkJKSEFKM0RQWEM5SnZsaVEzVE1VdE5zczJuQTRScUdxQ3p1Q29PUHk5ZGp5VEw0a2RYWllVbm4wU3hkVEdHa2hxTENCZ015SWt5bXdQMTdGRUc2OUhlT1d5cUlWYnpFY3lKYXJSLVRqUTdvVWxMdGEtTmxPN3FEVlBfRTIzUklGLUNib0MzOGUtR19wckU3NUdzVTRXSHdlV1hyQ2s5VDhhb0N4NzVuRUdkU2c?oc=5",
-      "source": "lopinion.ma",
-      "category": "Maroc",
-      "published": "2026-12-21T21:14:54+00:00",
+      "title": "Mercato: Osame Sahraoui (Lille), poussé vers la sortie - Le360 Sport",
+      "description": "Mercato: Osame Sahraoui (Lille), poussé vers la sortie Le360 Sport",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdjNXRnU5b2Z0amF2X193UG9IZ2dpM2Fxa2N2bC1DWFBhZlZJR19rWkRadDcxLXNRRHVHUGtpS3FrN2NhSDBNclJYRzVYRjN5R3RybFFWOTNhZGRZb2o4RTd2c1hrZ0Q1ZGVlbDR2ZGI5UTF5V3c5ZU0yRUFNRkRqaDNnaERTVkdHLVVGazhMMFJWSU5nb1NYUjZhX0o3MWVPaTBiVXY0ZG5HUXI2WkYxLUdRTDBGcEN3UWc?oc=5",
+      "source": "Le360 Sport",
+      "category": "Sport",
+      "published": "2026-12-22T05:09:00+00:00",
       "image": null
     },
     {
-      "title": "HealthTech: le numérique peut-il transformer l’offre de soins ? - LesEco.ma",
-      "description": "HealthTech: le numérique peut-il transformer l’offre de soins ? LesEco.ma",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTGVVYlhRMW5UM09vQzJYY0UtZ3RfR3pNUmt1UTlMb082djVlbEIxeGhPdDlmcGc2b01pYkRfdTZYTFJ2VGNpeURUSmNWVFFLQVgyMmlrZXhLYVYxMWJILTVBV1A1S3J1ZjlZYlZDR1FvcV82N28wODAtUWFIRGJIa05hOHFLNy1xbThBdUdKSUlsZw?oc=5",
-      "source": "LesEco.ma",
-      "category": "Maroc",
-      "published": "2026-12-21T21:04:46+00:00",
+      "title": "Couacs en série, demande de suspension et moratoires aux Etats-Unis : les jouets IA vont-ils passer un mauvais réveillon - Libération",
+      "description": "Couacs en série, demande de suspension et moratoires aux Etats-Unis : les jouets IA vont-ils passer un mauvais réveillon Libération",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQV3ZLV2dobDZoc1FYdDJfMGJIQ3hsUG9lLUNTbkdrNkhSMGE2cmtBbTVEc1lyd2t4cGFFc1hxZnVyUkljN05SRFM4bHctTXNsSUdrbXd0aGpQdWJTeU5sTk1aUDB5bU5tT1NxUXFfUUFPRml4QUMyNWEzXzBEamg3NmN6OXo1WmwyWElGODNWakxydDRsb3ZWZV8wcEFJOERRZmNhNEFGc2RhOU5aYnlUb2xscjV5WmtzS1RWbEFaSkpmZlBkdUdMSU9BUU9udnNhNkpuSUUwd3JfYUZveW9Hd0l1ZEV0cTRDemkzYlo1TEIwdXk4eVltSmtGVUpvYnJzQko0dl82SXlCc0IySkxOMU1jaFpEeDc3TjV1dG5Zbnk5YW5VNzJ6eEVLZVFwTGpS?oc=5",
+      "source": "Libération",
+      "category": "Technologies",
+      "published": "2026-12-22T05:05:00+00:00",
       "image": null
     },
     {
-      "title": "Sénatoriales 2026 : la DGE dévoile la liste des 54 candidats provisoirement élus - ledjely",
-      "description": "Sénatoriales 2026 : la DGE dévoile la liste des 54 candidats provisoirement élus ledjely",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMTRBSlRBOXRIZnpEaU53eFJxSGc4TGkyOUVrRFFudnFlOFFqRHhEVzZJV3c3bFRNS1Z2bzN2X2g4R3NrcERYQlBwekRGTEtTVjFMUS1zZ2swd3dwR0Y1SWFOMkpOU3FqTnhqU0p5OThsc01MV2R3LTRjYjNFaENYVldiaGlHcUxVbWdEc2swX2tvM21fR25lZGFqeVVsQUtDdFdtdUNaaDk1YTlDMVFj?oc=5",
-      "source": "ledjely",
+      "title": "Beyrouth, ONU, Philip Young et SpaceX : les informations de la nuit - Courrier international",
+      "description": "Beyrouth, ONU, Philip Young et SpaceX : les informations de la nuit Courrier international",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT0N4WUt1SndYbFQzRnl3dGthUVpaTjNhZE5JWjE2X01kQWtFaXZBUXJOZjZval95eVRod3l3aVJDQ1dfQ0RoUkg1R08yeHUyVlJ6YUlhY2JBbzBuT1hPSTJXR09acnBidDliY1BIdEJacGhSMHBQWTRZT2NRdE1DbGxBYUhQRVdIaUs3TTRxWTZqMHhRN1l4UWlJWnVZaTFkeFRQVEVJdVFqTHJUbzNDR25pM2hqclQ5OFpzT01FdjdWRTRyVHRqWXhNTjJNWHFvYUx0MmpuVHM?oc=5",
+      "source": "Courrier international",
       "category": "Monde",
-      "published": "2026-12-21T20:56:45+00:00",
+      "published": "2026-12-22T04:55:02+00:00",
       "image": null
     },
     {
-      "title": "TikTok au Maroc : plus de 800 000 vidéos supprimées en trois mois, l'algorithme veille au grain - SNRTnews",
-      "description": "TikTok au Maroc : plus de 800 000 vidéos supprimées en trois mois, l'algorithme veille au grain SNRTnews",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBNmg0ZkQ1RFYxR21YMDNxSWJ1YW5VWWZCNGZqNVF2Y0dJOEdLRDI1aWVsOFBmXzdtUjhUbGdQaUlNM25UcVhDMlpmSndib3JWdDR0dHQ1MWdVMkNZZlV1VmF4UjhzaHlXNFVaZ1FRYndFbXZpelIyekh1dTgyODJ3UHUwaUxlUXNwZVhvX3AxOEJVRVktZEJZTUJhT3JUVW5hd3habWJ0UkRwUFloclczTF95b1BnaHJxb2lKd2o?oc=5",
+      "title": "Mondial 2030 : le Maroc et les États-Unis veulent renforcer leur coopération dans les transports et la logistique - Le7tv",
+      "description": "Mondial 2030 : le Maroc et les États-Unis veulent renforcer leur coopération dans les transports et la logistique Le7tv",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZXdsYzRSQlRFd1B1VlQ4Uk56N3Y0U1NVQ05zV3Fna0J4UnNEMnpSaEs4Sk5zaUlSRGNlMnlMakYyNGNBRGRHTTFZM296YzlBbmh6bENqOUc2T0lmSFJQdUJQY1JRcXdOSzB2QjAxYUNMZDRCMEo4WjZicDdHXzdDQTZyVnk3UU1PVmIwWHgyYXQ3SUlZRVdvZXYtbm5kdC1Mc1J1ZEFpOFlxRGR5Nl82ZlRXTWRYWmltTkdMSHBRaFBaZVB0VmVqZmRZVlVROEdNSV9LWnI3Z0xFT1k?oc=5",
+      "source": "Le7tv",
+      "category": "Économie",
+      "published": "2026-12-22T01:16:12+00:00",
+      "image": null
+    },
+    {
+      "title": "Forbes classe trois groupes marocains parmi les 100 entreprises familiales les plus puissantes du monde arabe - H-NEWS",
+      "description": "Forbes classe trois groupes marocains parmi les 100 entreprises familiales les plus puissantes du monde arabe H-NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5scjdmV2pPMnhJWUE4aDQ2aGRwZHlnM2VVaFM4SHYxU28xeTVHdEUwczJ5dUExSlVKdnZiMUl0bHrSAUhBVV95cUxNYlhtRWxXZjVfTHpkWlBIWXlGaUJPRXBJUTc2R0hPLXRfMW9rbGRiQ2wtR3lVUWt2LU5CTHY0R08yV3FzQjM3anA?oc=5",
+      "source": "H-NEWS",
+      "category": "Économie",
+      "published": "2026-12-22T00:00:33+00:00",
+      "image": null
+    },
+    {
+      "title": "\"Notre manager, c'est ChatGPT\" : quand l'IA s'invite dans les pratiques d'encadrement - Yahoo Finance France",
+      "description": "\"Notre manager, c'est ChatGPT\" : quand l'IA s'invite dans les pratiques d'encadrement Yahoo Finance France",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOalBMemtuNXNvUlVjWTdMYWtRQUxIc3FtMkg0VG1fbUxZUm1maFdaU0l3UnNsZ2xSMlYxNXpUV3R1OF9BeFd1S2xMeEVGRVFfQjJxbDdpaTVzNzg1aU8xelJGY2dKRmg2SHBkV29CX0tvV0UyQWtPWHcyTmlvN0tCemJTTThTdm5JOE4tVG40Zk4?oc=5",
+      "source": "Yahoo Finance France",
+      "category": "Technologies",
+      "published": "2026-12-21T23:37:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Forum arabe de la communication: préserver la crédibilité à l’ère de la falsification générative, tributaire d'une culture institutionnelle fondée sur la responsabilité éthique (chercheur marocain) - MAP Express",
+      "description": "Forum arabe de la communication: préserver la crédibilité à l’ère de la falsification générative, tributaire d'une culture institutionnelle fondée sur la responsabilité éthique (chercheur marocain) MAP Express",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQRWR0TWxENGxUZ2tDMjBkOHNaVnNuQl9HV2VzQW5uWVRyQXdSeWZJTmFjV245NG9Vd1gweWM4dzZWQTg3X0Q5a0FqVzc1em1fZjE0QTNGOUtnSDNKV1haR3ppMDZUeS0tdUQyQno4WWVDb3ZtbHNOdXRJLUg1NHl2REo2dU5vYTZVZ1FpNWcybUc4eDBzQl9Kd1BuTDg1Y1NfemZYNlBucUk2STEyajRmQ1NJNXdKeUdzbEdUQlhrRmdyWm9SUFEtM0RBV05FZ2dQTUdCcWtrR1BsTmNkYURjeG43TVNFTloxUzFaenZuNV9ZWVo1T19oajNFYzNtUGZIRG92NU50bXJDRmZLa3pqLUhXSlVZRGNCQVlrdTVzMG1rQ3Nhb1YxVkxuQnlXb28?oc=5",
+      "source": "MAP Express",
+      "category": "Culture",
+      "published": "2026-12-21T23:09:52+00:00",
+      "image": null
+    },
+    {
+      "title": "2026, l'année où l'IA est passée des mots aux actes : ce qui a vraiment changé pour nous - SNRTnews",
+      "description": "2026, l'année où l'IA est passée des mots aux actes : ce qui a vraiment changé pour nous SNRTnews",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQl9OdXFGZGVxYi1WY3dQd0VSZzczc1Fsc2xSZTJJVjBCVTdVOFBkSjdHbTJsZENsdkQwYlNUS21TQWcyNzhpbkpOanhuSTR6SlpNckMzaHJ1SWhMYVJmYkZLYUx0WTUzZk1sY1ZSWURZS284NXpkRHdyV1FOSUxTM1RiMUE4cmc1Y1BsVTQ0QUkwbkdoRTVOVjVYNklNRi1NYkdiNzVSc0QxVzNrSG9YWU9sMHVNRC1kRnF6d0x5dw?oc=5",
       "source": "SNRTnews",
-      "category": "Maroc",
-      "published": "2026-12-21T20:16:00+00:00",
+      "category": "Technologies",
+      "published": "2026-12-21T23:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "\"EDUHACK MAROC 2026\": La Grande Finale de la première édition célèbre l'innovation pédagogique à Marrakech - MAP Express",
+      "description": "\"EDUHACK MAROC 2026\": La Grande Finale de la première édition célèbre l'innovation pédagogique à Marrakech MAP Express",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeGNscTgzZEE4ZWNuYkhOOGtBT1Z0UUREX1FBakc0NmFmWnFFWGkzdzNhN0ZaQ3p2R3VablVSZE9ndkZrcElLV0t3UlFMbFg4ZFNTaEFhaXpwWjJjd2p3TVZheEpQY00wci05OE9YZXhScExrUnZaNm5zaW9zbXV3dEJhUlVMVlRwQ0ktNURBaWU3UmpXY2VvYlFhOG5mbDRFTllkQmtKVkhRTlFHd0FCUk55YnhaOXJoNVZ4Y21LVlEzcURRby15SkdTcUVxZmRNNGI2QzZ1WXhkVGVvdWJWYw?oc=5",
+      "source": "MAP Express",
+      "category": "Société",
+      "published": "2026-12-21T22:15:31+00:00",
       "image": null
     },
     {
@@ -83,354 +506,39 @@
       "image": null
     },
     {
-      "title": "Vidéo : « Made in Europe » : quels enjeux pour l’industrie automobile marocaine ? L’analyse d’Oussama Ouassini - medi1tv",
-      "description": "Vidéo : « Made in Europe » : quels enjeux pour l’industrie automobile marocaine ? L’analyse d’Oussama Ouassini medi1tv",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPR3ljWF9FRG1jcEJ4ZGxSTW53S1ZMLXYtNktaRkxoTWVFeE1Ldklyc1NUVTdnZkNyWjIzNVlrYkVEbGhXeGRzbnM5Rkhmck1QZW96TWFzeXF0V0JsVW03SHBWbHNSX0ZTVVhWTHduQnNKNnk2SUdZa2RUNVU5bFBpQ1FoLTUyeFA2bHNrTjdfalZGV0x3bnJ6X1hHVWQ1WElKdVVCUnJoS1ROUldOeTEtRmhyWndmekx4WTlxRW5NZUtrTGtSQXlyX2V5MXZSRVdaTVJOaGFxQmcyYjZ3eEc5eWZIVVhXWWZfaUY0ZzlyYnJJQnJtUWs4VTZ5SFFMVE9MYVdtN0RkOVc?oc=5",
-      "source": "medi1tv",
-      "category": "Maroc",
-      "published": "2026-12-21T19:38:27+00:00",
+      "title": "Le Maroc concentre la majorité du capital de Marsa Maroc au sein de TMSA Holding - El Estrecho Digital",
+      "description": "Le Maroc concentre la majorité du capital de Marsa Maroc au sein de TMSA Holding El Estrecho Digital",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNmdtcFhDY0tFTTZraXY0bnVnNzFHdXZnVEFYSGxoVlNyOHNJQ0tGeGZPMktack50SmVYV1lpUnQxZDV5MmJoVUNCNUxtZjFyaDJ3cnRaYlJOeHNJVVdaTUlBUUZNT2dPYWJUQmhSRXgwblZubWQxX25fa2NzemZFTE05VHRTaTJVTmh5c3YybFo3aTZvUzE2R3lIUkVVYllFN210Q1ItSWV0X19wUWVGY0NtekIta1F0OTJCcmZPbWNZdFQ5Y1pB?oc=5",
+      "source": "El Estrecho Digital",
+      "category": "Société",
+      "published": "2026-12-21T19:29:18+00:00",
       "image": null
     },
     {
-      "title": "Myrtilles marocaines: une nouvelle campagne plombée par les aléas climatiques - H24info",
-      "description": "Myrtilles marocaines: une nouvelle campagne plombée par les aléas climatiques H24info",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV1FtWGloNmlOUGw2eTdzeGZmU1oyT1pWY3JyUjB1LW5JbUg0emY1dXZWcVNHalI1ZGFqbERxZVdDTlNYS1poYzBESkdxamZHejN0V0dPRGlBRE9zcHpudDVlQmRsNS14NVVUMnVrQ3Vvb0hoRVJWcWw2cmtkYWxqR3VQRVcyQQ?oc=5",
-      "source": "H24info",
-      "category": "Maroc",
-      "published": "2026-12-21T18:00:30+00:00",
-      "image": null
-    },
-    {
-      "title": "Maroc – Agriculture : la pluie est de retour, quels impacts sur le secteur agricole ? - Medi1 News",
-      "description": "Maroc – Agriculture : la pluie est de retour, quels impacts sur le secteur agricole ? Medi1 News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QRXV5Z0prbGZIU09xbzltUDhJMW5aZi1NcnI4UEpvRDZyU2lRNnJubVBsZmhYZVAxU0o5V2JidlFKT3U3ZFBGUWdxYUpBQ0xLNU00ZkVVeXJhS2lG?oc=5",
-      "source": "Medi1 News",
-      "category": "Maroc",
-      "published": "2026-12-21T17:51:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Radar actus Africafoot : Fil actus du 21 décembre 2026 - AfricaFoot",
-      "description": "Radar actus Africafoot : Fil actus du 21 décembre 2026 AfricaFoot",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZG9FUTBETTVHaWlGZVRnZWN5c2w3QVRoT2N6RVdfZzI1d2VFcmJCTlJRRkN1N2F2VlRzRTdfcmJ6aXNFQy1lVnN6aVdWQ2xSbll1Um9fSC03bG11MzBpWWgzcXl2RjdETEV3WkY5ckR1MEt4czI4eGVqNWlKYW1ZbjdB?oc=5",
-      "source": "AfricaFoot",
-      "category": "Monde",
-      "published": "2026-12-21T17:46:22+00:00",
-      "image": null
-    },
-    {
-      "title": "Audit légal. Abdelaziz Arji: “L’économie réalisée sur les honoraires d’audit n’existe pas” - LesEco.ma",
-      "description": "Audit légal. Abdelaziz Arji: “L’économie réalisée sur les honoraires d’audit n’existe pas” LesEco.ma",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQel9ncmJRSkNWUV9UVTZiUkxReEJ2TmQ5eUpBclM5NmN4bmR1RDB3aE5zdVVuZ0NFMkZCVE9hMFY1M2ZNNDdWLWRzdE5MVlZlM3dSVDFEWEpyV1gwY3ZTODdnSlVLdF9BWEtWeElCX2R4MldGTU9jcFFrOV9lLWx2ekFLVDEyOWpRZHA4UnJLYl9GbFNmcUN1ZGNLSnFGbFRPdEEtTHQtYzA5NldhV3VUZUJn?oc=5",
-      "source": "LesEco.ma",
-      "category": "Économie",
-      "published": "2026-12-21T17:21:25+00:00",
-      "image": null
-    },
-    {
-      "title": "Retraites au Maroc : ce qui va changer dès janvier 2027 - Medi1 News",
-      "description": "Retraites au Maroc : ce qui va changer dès janvier 2027 Medi1 News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlVXFoYjFwZjJyVXgtRzFDVXIzdlA2QkJRVlRRZkUzVWV3SnVHRERMQmx6OFNDUlRyb1RCamJvZlp6Y3doZXJLS2JYSlRrV29rM2diV29HdGFuck9o?oc=5",
-      "source": "Medi1 News",
-      "category": "Maroc",
-      "published": "2026-12-21T17:17:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Khalid Mekouar: “Le suivi juridique doit précéder le commissaire aux comptes” - LesEco.ma",
-      "description": "Khalid Mekouar: “Le suivi juridique doit précéder le commissaire aux comptes” LesEco.ma",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcVBhUWJXajRlaVVrYVA4eFc3X3pxczJKS2tjeTc3MXRQcndkT3dEWmNON3BaTmJpeHYtOEptQXdHX1dyOHEtbVVfdy1VY296WDgzZmpVZXRmX21xTXRGdTdJT3Qxcko5aDI2c3ZLTjR5eUlVa1J4bklhc0ZOU0VtRktjbXQ3RE1nMzlLQjg4Tk5lYm9IT0RRXzFMeUs4N1B6emhkd1Iyc3JIdw?oc=5",
-      "source": "LesEco.ma",
-      "category": "Économie",
-      "published": "2026-12-21T17:14:07+00:00",
-      "image": null
-    },
-    {
-      "title": "Remise de Wissams royaux à 264 fonctionnaires du ministère de l'Economie, des Finances et de la performance publique - SNRTnews",
-      "description": "Remise de Wissams royaux à 264 fonctionnaires du ministère de l'Economie, des Finances et de la performance publique SNRTnews",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ1AyYjFXb1l4c05iQldpbFhJMW9oQUQ0bjBaXzJDLXdVNkxuTEQwOVpzeXBLU2ZOc3IyY29pTm5oYi1lcVFqdnJHdEg3WGFLNHBjQWdsdmdoMVR5U3dYa3d1TkV1U0pkSlVSQ2xvQV9VZVl5TDhBTWoyWnlURnFnRnE2Z2ZDX1VuMjhhc2NlNWZMMjFtZWhIUVE2cVNfeGpMblhicGhkbTZjaG5IbW4yd2c5TWRNZkFhOURZdlkzUQ?oc=5",
-      "source": "SNRTnews",
-      "category": "Économie",
-      "published": "2026-12-21T17:04:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Guerre en Iran. Les États-Unis accusés d’avoir illégalement caché leurs militaires du Golfe parmi des civils - Courrier international",
-      "description": "Guerre en Iran. Les États-Unis accusés d’avoir illégalement caché leurs militaires du Golfe parmi des civils Courrier international",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPV1BKOVY3U1lCMDdIVlNyenVrMDZ4a0xlMzV2WEMyV0JpRjl4Z3pPa1IwYnN5OXBwVldEcUl0X3V5Xzc5a1hjWlFJUEU1MkxQNTRVeWtnY3NNNTVsRl9xMjdDbkhSRGFCLURKcUo0T3l4dk0zS1dBV1NMVGlUV1JxenhjblBIZUFWZmd6RldoWFl4TllMUkZNeThMcVpaRzN0bVdkcW14MmhHRFdIVUkwVFJuQXBDay1DSmNnUkZPZEp3VzhDMWlZbkFLWHRyQ3dvelRBb0Q4YlNONVFaWGZkOFFLY0xQNkxKWlhaQWwxSXA4QQ?oc=5",
-      "source": "Courrier international",
-      "category": "Monde",
-      "published": "2026-12-21T17:00:11+00:00",
-      "image": null
-    },
-    {
-      "title": "Football : le Soudan demande à la Fifa d’être qualifié d’office pour la Coupe du monde 2030 - CNews",
-      "description": "Football : le Soudan demande à la Fifa d’être qualifié d’office pour la Coupe du monde 2030 CNews",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUHhUM29IQlM5azc4QWRsM3FNVV9RaV9MYXAwNmxMYjhQbmhpSU5BdnpSTnBzbHNPRDFFWWlQVW5EZXZPRDBCSk1LQnpHa2NweVNOOUhwS1JLZkZ3RnJ2MGFqZTlnSzU3V2k2WDBScDQxTDBhSGN0cGlGcXBYc1Y1blptYmFEbDJHTFNmeVFGTVJFS0p2ZWN4bDdMalY5ZDdxcVZYbDZDdHVZYXo0eFZ2T000N1Bqb2UtcEE?oc=5",
-      "source": "CNews",
-      "category": "Sport",
-      "published": "2026-12-21T15:40:48+00:00",
-      "image": null
-    },
-    {
-      "title": "Fêtes de fin d’année : comment expliquer la hausse de 32,2% des réservations vers le Maroc ? - Lebrief",
-      "description": "Fêtes de fin d’année : comment expliquer la hausse de 32,2% des réservations vers le Maroc ? Lebrief",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQlJzYjBCSXpkV3h0bU10RjZqdVE3U3FIakgtWjZLWm8zTUZ0NFhrNjdWSWpwUndCU09BNGNKazNFYnJyQm9SS0pQTUU3QzFKY1Rjb1hqRjNKTTVmNGhPbnFoT3R1c1k2N0NUWVVYZzZVd0kyeFpGVENkd3RUZ2NkX095MnRhMkdFaUF2MjJKam9jbXlUVmVwT2t0WkRxY012SVF0dVlUUlJHeUE4VENsQjZzS0M?oc=5",
-      "source": "Lebrief",
-      "category": "Économie",
-      "published": "2026-12-21T15:15:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Tourisme : les nuitées progressent de 7% au Maroc à fin octobre - Lebrief",
-      "description": "Tourisme : les nuitées progressent de 7% au Maroc à fin octobre Lebrief",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLTRONjM3Qm9rUmxwQkc4Zmw4RnZERTRvemM3Z2N3WnlWSHhVMU5UUnY0aGU1WXc4X3BOcEw1d1l2NlEtWTNIdUF1UjVkdTc0RENqMmVSOXBHWEJPbEFKQ2pjSlE5SWpHMENWR1drdVFueDl6ZHVJRDlWVk5GYTA4V0Y1cU9LOUlTMU9JblBpZFdvdW8yOGFTWUJ3?oc=5",
-      "source": "Lebrief",
-      "category": "Économie",
-      "published": "2026-12-21T15:04:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Maroc : plus de 36 millions de passagers accueillis dans les aéroports à fin novembre 2026 - Anadolu Ajansı",
-      "description": "Maroc : plus de 36 millions de passagers accueillis dans les aéroports à fin novembre 2026 Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdWxXRkNGcTN5Ty0yQldSRVZ4cVVNeXZpZXZDNUJ6Wl9CMC1FY1Zhem5QZzBQTVpFclV3bGlVb3FRdXY3bERLUXJvLWRGR1JuQkdKcnl1TmJla2g5eVpOcGpMUHlxOXBqSEQyYzktUUd5YTduTU5TRC1Jb2RVX1lYV1RocklqTFlCeUlYR096bFdQUWMyU0xqTVpGb0RsVk9pOXZ0cjU3T2h6b3RmalctclB6WWFpc1Q0QjdSb1FQU1NSNmhaQjBwa2VaZDZkR1BiSGNzMVVKc0dHYURHLVE?oc=5",
-      "source": "Anadolu Ajansı",
-      "category": "Économie",
-      "published": "2026-12-21T15:00:56+00:00",
-      "image": null
-    },
-    {
-      "title": "Coupe du monde 2030 : Amaju Pinnick intègre le Conseil consultatif de la Fondation Maroc 2030 - Africa Top Sports",
-      "description": "Coupe du monde 2030 : Amaju Pinnick intègre le Conseil consultatif de la Fondation Maroc 2030 Africa Top Sports",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObU02S2NXWWlWaGNoY084ZWpielZOa05OM2ZZaDJEQndMSHU2VE5sUkpjRG16TWRpaE5JT0VrSkxHVnkwYkpBS1VwcVpEbDA5ei1DQkFqVVR3dXp1LTZIOWEyLUhZbDB5M01sQ2xaT3NfbmM5STgxd19waTJobkhBN1BZQlk2VnNuTmJxdzNwS2FJUDVjS0xqUGozX2hjZFFnVGFyZUFETVJZN2xhTW5CbTFxazVPWFE1eW4wdmw3bWs3RU9GUk9FOA?oc=5",
-      "source": "Africa Top Sports",
-      "category": "Sport",
-      "published": "2026-12-21T15:00:05+00:00",
-      "image": null
-    },
-    {
-      "title": "Coupe du monde 2030, la menace pour le Maroc - Sports.fr",
-      "description": "Coupe du monde 2030, la menace pour le Maroc Sports.fr",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1ZJRW9fU3RuUHhRN1Qwd0Exdlp6YnpDNVhDa1VrMjZmNnhxRF9JaTVjVUlmUFY1ZUlYY1BXWlZ6b3lyVDBrWTZiUDVSX083VzNZdkxvenpnaGRoUGtQUjRoNE1KNEptT0tPdnhkc0VfTDRZNGFhUnk2Y3NnbGw1aUhCVVhpbEZua3lETW1Hei0tek9YbTFfRmxvaEZoSExrcUxZ?oc=5",
-      "source": "Sports.fr",
-      "category": "Sport",
-      "published": "2026-12-21T13:56:45+00:00",
-      "image": null
-    },
-    {
-      "title": "Séance plénière mensuelle des questions de politique générale adressées à la Cheffe du Gouvernement - SNRTnews",
-      "description": "Séance plénière mensuelle des questions de politique générale adressées à la Cheffe du Gouvernement SNRTnews",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1o3SUxWeG5fZ1N3LS1xSkk0UVBlU2p3R09SYkc2ZzZJSG5sbHYwVjF3bEpPLTgwY2VmVnRwVmhfR1Yzb3FONm90R3pVTC13NlBoUVBLVkJLVFp0cFczWFc1b1J5T0x4bzdIUWFkVTJrRGJvMmFWeWJ6ZDQwaWpqQ183ZmJ2ZTJlSHMzLWd4VVpzbWVpQy1ZZ1pwUXAwdnRsbWo1ZDMyemRSc25zTnQtR21fOHBidw?oc=5",
-      "source": "SNRTnews",
-      "category": "Sport",
-      "published": "2026-12-21T13:55:00+00:00",
-      "image": null
-    },
-    {
-      "title": "L’ancien président de la Fédération nigériane de football rejoint le conseil consultatif de la Fondation Maroc 2030 - Yabiladi.com",
-      "description": "L’ancien président de la Fédération nigériane de football rejoint le conseil consultatif de la Fondation Maroc 2030 Yabiladi.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSVFXY2N2WUhVU2FRNVZMNFpyVWNmdkFFVGJGSUhzNWlVNlFGaUU2dXB2OGU4czNhZEhzZmJNeWFHYzVpZjVvaGZSMWFGc2h1YktZaGh2VjFrN0Q3UGtDYXNCWC14dlJ4TzhqT0hhNDVHaVgwYkEtdENscDNidVE1b3FSM25FblRHSDRERDR0TUhsTTR2UTVMaFVUUkwzaVpmbkJpeQ?oc=5",
-      "source": "Yabiladi.com",
-      "category": "Sport",
-      "published": "2026-12-21T13:37:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Trafic aérien : plus de 36 millions de passagers à fin novembre - Lebrief",
-      "description": "Trafic aérien : plus de 36 millions de passagers à fin novembre Lebrief",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMklKQzgzenFMenFfUkllY0s1OUxDVl9WZUkwNl9aLVNzc1R0b25TY0poYWdZQllaQldlc21leUhlbTE2OExoTnhBWjBFU0oyMG5LMy1qV3JPaV9mNXUzc0tJeV9IT3ZoNFlMY2F5VGZtbGRQZmdNT2V6ZjJYQ1g1TWVSN01qYWFRNk9vMmxHdElHZ19yVlg2bGNJRQ?oc=5",
-      "source": "Lebrief",
-      "category": "Économie",
-      "published": "2026-12-21T13:17:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Tamwil Moumtaz : crédit à 2 % Tamwilcom, qui est éligible - AgriMaroc.ma",
-      "description": "Tamwil Moumtaz : crédit à 2 % Tamwilcom, qui est éligible AgriMaroc.ma",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnpwR2JUdzBGU3RsZDV6bnZPNDJYQjlwdDZMQk5tcHZoUzZ1ME1CbjRBNFI1SnpOdklFTENuVjR5X0pUNmdCUUd3TkRMUjdZeEZudThtYzBVaHFCRGtwR2xMUlVyaGFSVVVSUm9kS0FRVGNUN1N4a21ZaV94UHR5ZjFKOUJJaUZkdjVlVm0yNA?oc=5",
-      "source": "AgriMaroc.ma",
-      "category": "Économie",
-      "published": "2026-12-21T13:04:13+00:00",
-      "image": null
-    },
-    {
-      "title": "Matthieu Tenenbaum nommé directeur général de Stellantis Maroc - Medias24",
-      "description": "Matthieu Tenenbaum nommé directeur général de Stellantis Maroc Medias24",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUw0N3k1c3ZFdFhfT2NWeU81S1NYX1FwcUhWS205VnNlZno2VERNZ3ZXX3VJN3BIdVpYQ2o4bnFXdVBGRmZxSEhnellITURMVERTenN5Nmh4X0hiOHNtVEtkSkU5NVFqWlUzcXlYcUFSUkpQVVFGWjBRaS12RkdhWnpoVmdTcTBWMkRzTFFuQ1AwSWN4R2xERGFtWEp0NHNCbU12QW1R?oc=5",
-      "source": "Medias24",
-      "category": "Maroc",
-      "published": "2026-12-21T12:56:00+00:00",
-      "image": null
-    },
-    {
-      "title": "actualites BABCOCK INTERNATIONAL GROUP (BW3) - Action | GB0009697037 - Cotation XETRA - Bourse Direct",
-      "description": "actualites BABCOCK INTERNATIONAL GROUP (BW3) - Action | GB0009697037 - Cotation XETRA Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVNBWWdodk5zNzRlZ2VpdzZTc3lhOHZEMVBzZ2lBNVBVbWFqYTlhd3pOUzhsTEJTM0tFOC02OFRjSW9EOTRjMTlfczF0bW9aV24tSC1jOGtpTUxseDQ0OU1JLVBXdDZaSkNFMEJDOW9rbHRSYUVtdFJwUUVzVm04STlCMFZOSkRwamJ5c2FLNUpwMzRNRHNiUXdnSms1YnB0ZVlzdzN2bWd5TC1f?oc=5",
+      "title": "Drone Volt accélère à l'international sur le marché des réseaux très haute tension - Bourse Direct",
+      "description": "Drone Volt accélère à l'international sur le marché des réseaux très haute tension Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPdV9DZkotRDlUTTc3WUwtSVNqZXNJY0c1NHJDREctNHNhaHUtS0hIUHAwMDJjOEo2UHhMeW5EcUladGxZSDZSYUpLbmRKVjNJZkMwdzJHWGd4aDdkNGZPUlVWTERWdDhsV0RuWVRMU2taSjhna3VORWpBUXZiYlU3MkxPZk85cGlkSU15bHFIRU02UENzOE1BcXJkN3RndVZTeGtab3FSck1ZY1RnQU9uanNCM1V1TGZzVkJYOWZSeXAySFlRaVZNUUdaeGVfRGVBbzFUV3NZSjBFdFVrM19MNHNwVFdiOW5oSm1uVXZTSk5iWWRXUE9abnVXMWNQYXNPdms4MEo5R2RCZTAxdmgxbnZpSzRNLWhYdWtuV2otRGpSWkRoZWlSVzgyaw?oc=5",
       "source": "Bourse Direct",
       "category": "Monde",
-      "published": "2026-12-21T12:30:57+00:00",
+      "published": "2026-12-21T19:06:00+00:00",
       "image": null
     },
     {
-      "title": "Aéroports marocains : plus de 36 millions de passagers à fin novembre 2026 - Finances News Hebdo",
-      "description": "Aéroports marocains : plus de 36 millions de passagers à fin novembre 2026 Finances News Hebdo",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVnd2YmdVSTl1MXpWRG5LU3pmOXpUcC1sdzdxUi1ZYWRuZnNjZjRaMU95NWh0d3Y0ZElBMDMzZ1pFd0tPcl9ERU1GZUsxc1VSZXNIZXl2TkVhRlZyZ2dGdWlBc0JDZThILXJubTNuX1N1UzdoMU82YzBGUVZBcVQ0ZUVtQy1VdXN0aFZtUW1iTUtoZFVHRGlmTVlQMUk?oc=5",
-      "source": "Finances News Hebdo",
-      "category": "Maroc",
-      "published": "2026-12-21T12:28:00+00:00",
+      "title": "Investissement à l’étranger et négoce international. L’Office des changes donne plus de latitude aux entreprises de CFC - Medias24",
+      "description": "Investissement à l’étranger et négoce international. L’Office des changes donne plus de latitude aux entreprises de CFC Medias24",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVXVpcllXeXR0dE4zd3BKZDFUdGcyeGpIZkg5dGpFbHFwOTdvRWZralZYWWZtYl9RU0ZqOWw3b2Y3eVF0aUttY0pWYzF6d0Jha3NpYVdReXNzWVZ5S0gxZWN3TUI0amtHSDA0cGlzQm1wOVoxcjE4Wk9hbGw1Vjh0X1QxWnpJc01oaUxlLXhYek45MERmTUdJVlJ1by1FU05SeW9BOUx1UnlKalJqMjh6RlZNbXpnZV9pc1ZCNWZOR0ZQU3FTTjhGV1dIMjJzOVB5TEljVnhEVnhieXJxU0MtNjloeUc5WDZsbzlZOUdn?oc=5",
+      "source": "Medias24",
+      "category": "Société",
+      "published": "2026-12-21T18:30:00+00:00",
       "image": null
     },
     {
-      "title": "Carburants: le plafonnement des prix aurait coûté 58 milliards de dirhams, affirme El Mansouri - Le360",
-      "description": "Carburants: le plafonnement des prix aurait coûté 58 milliards de dirhams, affirme El Mansouri Le360",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQl9XanpxaFE2cVpzV3Vwd2V0R0NGanhaWUlselF3SWxjc3ZQdC11d182di1OOTB1eEFTa2pzZEpEQ1paQ2tyWHJtbHVUUzNadTV4bkI2QjBneXdrdVJuM0o4a2xLd2lsWllUM1NkMGxVMnh6SlNnTlMyNnAwYmVrSzRqM2J1d240TWNqMi1wMnd1dWNkbTdOYXNiLWkzR2VaYVRjNndZZzZ0TkZEOTBhRTlvaTdxbVNEeUdFVVNlZG5SSXRXNUhwWk1ocnlWaGM0RzUyQ25ReTNHSndmWmtYaGpzVQ?oc=5",
-      "source": "Le360",
-      "category": "Économie",
-      "published": "2026-12-21T12:11:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Tourisme : l’ONMT mise sur les expériences pour attirer 21,8 millions de visiteurs en 2027 - Femmes du Maroc",
-      "description": "Tourisme : l’ONMT mise sur les expériences pour attirer 21,8 millions de visiteurs en 2027 Femmes du Maroc",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTFRaNE4zQnFCcXJTQlFaYm9URldxUF9KcmdXRlI1WVNwVjU1SVl2aWhVOEhGdkF3T0E5UTFVdUZFWGVqZ0U4Yy1ER2xtZHZKcy1FRURCal9Uc0NmY3ZDcWg4LUt5a3lUR0xIV0dDT05ZaUZ6a0dnNGhTNXFMNk5SUmtSWmZpcXBLQ1U4LXFfN0E3NDZlNEVKUF83Y1BoMGFYRWZ3Vm5udGJCZkJzWlBsNmVNZTJxZ0toU2tlM1F0Q0c0MVY5di03WW53?oc=5",
-      "source": "Femmes du Maroc",
-      "category": "Sport",
-      "published": "2026-12-21T11:13:20+00:00",
-      "image": null
-    },
-    {
-      "title": "Guerre en Ukraine: \"La justice doit enquêter sur les ingérences étrangères\", plaide Charles Consigny - RMC",
-      "description": "Guerre en Ukraine: \"La justice doit enquêter sur les ingérences étrangères\", plaide Charles Consigny RMC",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMTVjTEp6allITnJJcmhxZ3F1dHNQYzVJTldtbXk4RTlqTlMtTEtjem44N2dHOVRxY0Mza3lHdzdTQnVHWDVSSUktX2NqZGZpY3dyTFJ1UXdZdUZfZXp3UEdydHJMbjhSSXZITmRVcDAxNllLQ1VHdU1qU0lIeGRVcVRJeEE0dEF1Ym95cnZZZ09wWEtjUGoxa1BHRnNuTy1JazFuSFJnN2xZT01zSk9hejRqT1ZoR2g1eG5VRjVXYjZqX1R4eDdhcER2bVI2QkdMeW54bWpzNXhNQ1NDYTg3Uk1FNE8ybXBmZVRTSzFsWWVReVpCWVBv?oc=5",
-      "source": "RMC",
-      "category": "Monde",
-      "published": "2026-12-21T10:56:54+00:00",
-      "image": null
-    },
-    {
-      "title": "Texas Chicken débarque au Maroc avec 40 restaurants prévus en 10 ans - LesEco.ma",
-      "description": "Texas Chicken débarque au Maroc avec 40 restaurants prévus en 10 ans LesEco.ma",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGtJbUN4MzNTY3h5T2FDWTVmR3BIUTdtbGdjSDRpckMxMGVEaTRCSm45T25LdktBZ1U5U1VXSWNZVnhOOThpdEc4OUZaVDN1eVNZZWtLR2hSSU43MlUwdkdkeHBmbDYyTnBDZ2hjdG5rNGVDWGI3NXhwbjE2aFVoTWVtZllPQUNEN2ZwMmFGb2RwbTBVQ0FnZXVEcVdQdjVZc2c?oc=5",
-      "source": "LesEco.ma",
-      "category": "Économie",
-      "published": "2026-12-21T10:02:59+00:00",
-      "image": null
-    },
-    {
-      "title": "Contreplaqué égyptien: le Maroc prolongera la taxe antidumping pour cinq ans - Le360",
-      "description": "Contreplaqué égyptien: le Maroc prolongera la taxe antidumping pour cinq ans Le360",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbjZQaExHSjBXZTBSSjJ3TkxDdlNCT1cwYUlwZkx5T182ZklQYXpnTHAyQkIyOG9hNVFHOW1pdm9palJZRC1qMXNyQjQwbWJYaXh2RE9Da0JaMFJ6RF83ak1MTGxMZGxvSm84OGtZTEZ1RTRxZmdqdlBIblhScjJ0X0NQdy1vQkJPSjFMZ2ZWclB5LUR5SU1ia2I3Ym1OTnpKbktBSUJPaVJ2S2ItOWNkaURNa3dqbV81S1BPRFM0M0JtYzNzQ05pRUFKRDY?oc=5",
-      "source": "Le360",
-      "category": "Économie",
-      "published": "2026-12-21T10:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Coupe de la CAF: le coup de gueule de Youssef Chippo après la défaite du Raja - LeSiteinfo.com",
-      "description": "Coupe de la CAF: le coup de gueule de Youssef Chippo après la défaite du Raja LeSiteinfo.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdVNWS0VoM1dtdnU0d0FkZHp4Ti02bkhNZEpNMm03cmVFd1lpMWNHT01HXy1ZYjhsT3NXYzFvNXlZSjRLYzZwUThhN3p1V1hhSlVtMW00UFNGSUlkRlNUbUNiOVptMXA5cEhOUVZRakNycTNUaHpMd3o4S0o0YkhKR0Q5TDJ5LWNYRmxLWjF5anNlYjBLQ1ZuY2g0bXJ1T0hMdW52SWp6bC1nclVDV0NjVzdwcU9lWFpqakFweGFR0gHDAUFVX3lxTE15dUE2X3RubEE1aW5NSHpVLTliWFJuVDZPR0stRVpEV3ZjS1prNTZJTHE2TnU2QkFyWW5fX0kzeThuQVFBNGJHaXBlQy1lSmN2LVhoWjNwU09JSDh4dkNTQ2ozZDlwS0hhMWNUNkIzNVE2Z0xGQk12Q192MURxclNJVWpSbS1iXzNjTU1MRjVhRUhWNmdUWVhCZW9STm9raDFrUlZBOXhSc1loV3VMR0JZM0RxN3FXUGE2V2toSXY0WlBlQQ?oc=5",
-      "source": "LeSiteinfo.com",
-      "category": "Sport",
-      "published": "2026-12-21T09:47:00+00:00",
-      "image": null
-    },
-    {
-      "title": "International Petroleum Corporation (IPCO) Repurchased 89,487 Shares Under NCIB - TradingView",
-      "description": "International Petroleum Corporation (IPCO) Repurchased 89,487 Shares Under NCIB TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNyV3NlWXJnNFZzUkVDM3dCdjdHeFZLRUp0MlZhU1ZsZkNzM1dHMnNtODJLZXdKVU83cjRIY3JwUVMwZTNwRFV0RzMzV042UEhPVHNBZzgxYzhDeXNqRkJzYXV1cURENVZPQXJsdFVQbGJEZTBma0VadzQ1OTctc3RHRVdoX1NDQWJIa3dDNk1jQ1hJaTlYdWk3S2ZnQlN6SjJRM01pc0l0RzJHMElPZGIzOTY3WktFZ1lzak01LUNlcEs1R0pSUk8tWFZkU0dNczZMMQ?oc=5",
-      "source": "TradingView",
-      "category": "Monde",
-      "published": "2026-12-21T09:45:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Le Parlement tibétain en exil appelle au soutien concret international-Actualités-Radio Taiwan International - Français - Rti 中央廣播電臺",
-      "description": "Le Parlement tibétain en exil appelle au soutien concret international-Actualités-Radio Taiwan International - Français Rti 中央廣播電臺",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Tc2ZualFXMWlndWxkb1JYTGw1ZHN5WkNZa2hkMlVLb0x1MUdnbTZQU1d0b1lqd1VUaG9VdkJnSWlrbmNYR195VkpGQUJvWXNqMmwtTzFOeGVxSmZH?oc=5",
-      "source": "Rti 中央廣播電臺",
-      "category": "Monde",
-      "published": "2026-12-21T08:32:18+00:00",
-      "image": null
-    },
-    {
-      "title": "CAN 2028 : la CAF cherche toujours un pays organisateur - Lebrief",
-      "description": "CAN 2028 : la CAF cherche toujours un pays organisateur Lebrief",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZEJMdWs2MGJuZjVldkRPN2FSR1ZMR3NJNDItVnBfd1dLbndFU054SnFaWWlyNWJUeVhyWHRnVHhZVEt1UzVzNXdmdVBpTkVVcjhlNG5UakxuRUV6a2FKaWtlMk40VzNOOG54ZThyV3kzRlhoZE5xMDBDUnQzZmVUaS1VakJ4OU5NOHhmZ1N4bm9nY3gzSHNMdlYtbVlMUktpTndQdA?oc=5",
-      "source": "Lebrief",
-      "category": "Sport",
-      "published": "2026-12-21T08:21:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Maroc : l'inflation annuelle atteint 2,9% en novembre - Finances News Hebdo",
-      "description": "Maroc : l'inflation annuelle atteint 2,9% en novembre Finances News Hebdo",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zR0ZXZmdXb3JVY1daaXd4N3lud2Q0WVpGMV9fQlZieXd1WjdsSWVEZHZOdUdNQVRBZnpTNFVBSHBQZE5SWEhjT1g1dFItdUhr?oc=5",
-      "source": "Finances News Hebdo",
-      "category": "Maroc",
-      "published": "2026-12-21T08:02:00+00:00",
-      "image": null
-    },
-    {
-      "title": "MG INTERNATIONAL : Information relative à un projet de changement de contrôle de son actionnaire majoritaire, - Boursorama",
-      "description": "MG INTERNATIONAL : Information relative à un projet de changement de contrôle de son actionnaire majoritaire, Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPU2doMUZ4Z1lXTXpMWTRrblEzb0hJMnJwQW12emtFNXZ1REl0cV9xZjdZc3VFaVNZNGVGeXJYYVI0OFllVGZyUTlZV08zSmlUdkYxb0otWi1JYW4xdzBTNUMtWGlrV2lKUzJTakVGUjlhekdQNmExNHRBSVNJN2lVSWhQSnNxMTRKYk5oWGtwMlVPRGRaSDA5ZkNlLWt3REZEU2hqVm83UG10alNHWlBfVzhCb1JBeE9YMS1GX2tMVkh5LTVVek1LbEhtMHBFRGQ3VGpCa0dlVVRFbkRVYmxtRE9HRkR6eEczRVpTYUxMTG5SN0tHU3YtZ1BNeEo5eW84RF9seExxcWNRRGJDejlkWXNNUHp1N2dZUFNfamRDT3BEa2ZHOWfSAasCQVVfeXFMUHV3cm5zYXozMDNJY2ZIbVZkTVhlWmRyMTN6OWF4YXZQc3VDd2c1aG11UFRvUkhnUG11Qkk5cWNPeTZyWVkzX1RNUFR2RWJxVXJvNVpxN2ctUFYwekJobEV2eG85WGpMeGozb0RZbkY1SXFVdUZLUU0xUEdkdlFSWThBTkVPd1pMUGdmLUQwMll6UW5rV2sxNWQ5b1lpcDU3UDh6M0JpNVA0YS1ob0d1Rm1TQ0dGUk95Z2xhbERxcmF1c0dXUHY1dWpzd2tPZjQ3YzE1dlpKb1Y2LTdxT3E0bDNTQ3RfenhJRmU0TlF5UzhLWEZVREZSdExoSERuQkVSUWUyT1VGUXpIN3pXSEdlal94ZDZZNGhyTzJfYjNpclhGN3VNdzk5Z082Tjg?oc=5",
-      "source": "Boursorama",
-      "category": "Monde",
-      "published": "2026-12-21T07:55:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Alimentation animale: les exportations russes de tourteaux vers le Maroc ont plus que doublé en dix mois - Le360",
-      "description": "Alimentation animale: les exportations russes de tourteaux vers le Maroc ont plus que doublé en dix mois Le360",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVUR0U0dYTXpKM3lJRjF4NDVQS1B2VGtqc3N0MlBTQldvWDdwSkF3OVo3QjdubExDN0xIejhJQ1ItcjNmMDlvVmM4eTVSanA2YVREUk1vVll6M1NfVGUwb0F5TDFNZUdxUWFRT1lCYmVjTG12UDNGUGE0WWFHUFhnVklyUlhya2NKd3F0UW52QzdRMU9YWnlSTWhJdldLLTVEd18wZGw0SkcxX2Q2cFpfX2x1ZnRuRk16Uk9GSXh6cVNEV01ueGFGMGNRM2dqb2dEbmtydVY4LXhSLWVsc25VVjQySDY0VjVVSVVj?oc=5",
-      "source": "Le360",
-      "category": "Économie",
-      "published": "2026-12-21T06:46:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Amaju Pinnick nommé membre du Conseil consultatif de la Fondation Maroc 2030 - Le360 Sport",
-      "description": "Amaju Pinnick nommé membre du Conseil consultatif de la Fondation Maroc 2030 Le360 Sport",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM2xWNlI1M19QUzh5MExPYjJ0eFgxR0pGUzVPakpZdlRfMER5QzlVX3dEQnRKMlNQck1rY044Ym5oOEl6amJSM3lESWVrZnpqYS1ySEp0c2lSX3plOUs2TzF6TVAxVjd6Qnh6RHZoaGIxYWt5YW9yaEhBekNfUFVBTjVJU3hIc2YtNEZyTGFVV1Y3eEh0OUhDNWxoWWpibV8xbXFYd1FLV2V6R0tmek1ySkxIT0JEXzNSNmpRMjNXZlhkRlN2YkFjd2FOR0MwN3NRbEE2QS1teFV0dw?oc=5",
-      "source": "Le360 Sport",
-      "category": "Sport",
-      "published": "2026-12-21T06:41:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Macron au Liban, sacre des Bleues, mort de Frankie Valli… L’actu de ce lundi 21 décembre - Libération",
-      "description": "Macron au Liban, sacre des Bleues, mort de Frankie Valli… L’actu de ce lundi 21 décembre Libération",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVjRJNnN2SGhzdmNUdzgtMG9QZTJTNmNVRFVOMnQ5aFBsWC1VMjRGS1RvckU2QzRkdmJ1WmxsTHZxMUJZSk1mcXRzNlZaUWxvcWduNjhaR3UwTFdmN1lJN1JiZVJzYkhsYXN2ZjNfcnZRYTFaT0ZLUGd4NXhNblI5VjhPSnJrNFFGQ2JVd2ZLeUZ1alRuSzFpV0NQWW5zSS10d2pqbVF4SHNnRzZCVW9xWk4zZlBBdk9wZGF3am9lRmFUS3hDWGg5bVdiVDZHY0RQbUlCemtQZU00c05sTU5xSFk0OGN4YkQxcVRNZDEtY25jRkdULUhiXzVRTU8?oc=5",
-      "source": "Libération",
-      "category": "Monde",
-      "published": "2026-12-21T06:40:27+00:00",
-      "image": null
-    },
-    {
-      "title": "Le RB Leipzig va-t-il devancer le BVB pour un nouvel international ? Actualités et rumeurs sur le Borussia Dortmund - Goal.com",
-      "description": "Le RB Leipzig va-t-il devancer le BVB pour un nouvel international ? Actualités et rumeurs sur le Borussia Dortmund Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNGh3VkM2UWZyZ2dyYjRadW5fTjRUM1M0Q3RpYXVYMGJrRmNaOFdMelhTa3NtdlRfV2dta2t5OWY5RlVKZXJfQU9xaEFhVDV4d0VXQ0tRR3gzQ21weXpHejZmYUQxSGhRS1d4NjhWQnFnYkNVa0lyeEFTVC11TUVxYVhPa0dpUVctOU1IT1A1NUdOazVaTGlrcThqSUpiLWV6RmRyNE1RTXJIRVVvNXdGWmlVOFhmOG5QN19qcDhGZDNpYjFqU1BHbTdzSUhZaEFKOF9HZ2lxS3F1R3ZwUHFZUFlTX1pOTHZuT0dlbVg3RnBiYTl2?oc=5",
-      "source": "Goal.com",
-      "category": "Monde",
-      "published": "2026-12-21T05:25:38+00:00",
-      "image": null
-    },
-    {
-      "title": "L’ONU et la crise au Soudan - Unric",
-      "description": "L’ONU et la crise au Soudan Unric",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtOVZUY1U4VmF2bm1XdHRFdEd2NS1qaEg1X1BYNjdvYmJoc01Ob2NUbWUzd0tiaERhQWc0NTZRamVEQ3JYZURCdHdVaFhSTTYzZndCRjNaUlNOWEV6WFJMeDV1T1lBM00?oc=5",
-      "source": "Unric",
-      "category": "Monde",
-      "published": "2026-12-21T05:00:19+00:00",
-      "image": null
-    },
-    {
-      "title": "M’Hamed Aouzal: l’épopée d’un géant du sport marocain - Le360 Sport",
-      "description": "M’Hamed Aouzal: l’épopée d’un géant du sport marocain Le360 Sport",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV0c0OWxESmFETFJlY2UycUpYX1duUUdhOFg5RUFUOUxOOXd3RFVFNERFSS11OFpnd3VHMlRJWHVEVDBSODVZRTMwRTR3eGVJWmdKVnpXYzBqT3FFenpTQWFudVVBMExJSE5wdjFRbUJ0clF4UEFpOTNLbmRCN1JFSmFWRFN4UDREc1lmRzFwSkFuTktTemxUczhZN3IzY29sOGZtbUU5WVlUajRoYVE?oc=5",
-      "source": "Le360 Sport",
-      "category": "Sport",
-      "published": "2026-12-21T03:31:00+00:00",
+      "title": "Renforcer la résilience des chaînes d'approvisionnement grâce à la technologie : les enseignements de l'industrie de la mode - JDN",
+      "description": "Renforcer la résilience des chaînes d'approvisionnement grâce à la technologie : les enseignements de l'industrie de la mode JDN",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxObHBEbER3SEkwVzB3MmFLcmRTLWxoeE9PbElGV1BVYUc0MVdYNHlDUzduNS1GYllaREdENEhxbnBTdDBtTU9nTnpfSWJiWlpJdG9wb0RLaHlKT2ZNV0FJMjlCdjhjc0lnbGFHM3BDRGNvbmtYSF9xZVJvS3BOb2txVjhQRkw1aThXRlNDWnVJMW80Y0RYcFZyRE5FUFA5VFpRb01vQk9BUEZwc1NkTE1ocWZDT1UtSWxfUWM3RFJDb2h1ZVFDMVJlWVlydXpjNkstcGdOSF8tX1A0QVUxakdmdWoyQzV6SWFZQXUzTVd2d0dUNDlOWGxmSFplSk9FVmVkUlViSVFvS0tvV3JqSHJyY1I2Sjc?oc=5",
+      "source": "JDN",
+      "category": "Technologies",
+      "published": "2026-12-21T18:00:13+00:00",
       "image": null
     }
   ]
